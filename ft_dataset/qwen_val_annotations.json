@@ -1,0 +1,910 @@
+[
+  {
+    "id": "summer_Chabarovsk_p100",
+    "image": "images/summer_Chabarovsk_p100.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p100",
+    "ground_truth_classes": {
+      "Shrubland": 3.9,
+      "Grassland": 59.5,
+      "Wetlands": 36.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Grassland (59.5%), Wetlands (36.0%), Shrubland (3.9%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p101",
+    "image": "images/summer_Chabarovsk_p101.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p101",
+    "ground_truth_classes": {
+      "Grassland": 36.3,
+      "Wetlands": 62.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (62.6%), Grassland (36.3%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p102",
+    "image": "images/summer_Chabarovsk_p102.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p102",
+    "ground_truth_classes": {
+      "Forest": 12.3,
+      "Shrubland": 1.5,
+      "Grassland": 6.7,
+      "Wetlands": 29.8,
+      "Water Bodies": 49.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Water Bodies (49.6%), Wetlands (29.8%), Forest (12.3%), Grassland (6.7%), Shrubland (1.5%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p103",
+    "image": "images/summer_Chabarovsk_p103.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p103",
+    "ground_truth_classes": {
+      "Forest": 9.0,
+      "Shrubland": 5.2,
+      "Grassland": 50.2,
+      "Wetlands": 34.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Grassland (50.2%), Wetlands (34.9%), Forest (9.0%), Shrubland (5.2%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p104",
+    "image": "images/summer_Chabarovsk_p104.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p104",
+    "ground_truth_classes": {
+      "Shrubland": 2.0,
+      "Grassland": 62.1,
+      "Wetlands": 35.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Grassland (62.1%), Wetlands (35.6%), Shrubland (2.0%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p105",
+    "image": "images/summer_Chabarovsk_p105.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p105",
+    "ground_truth_classes": {
+      "Forest": 1.3,
+      "Grassland": 34.4,
+      "Wetlands": 64.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (64.0%), Grassland (34.4%), Forest (1.3%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p106",
+    "image": "images/summer_Chabarovsk_p106.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p106",
+    "ground_truth_classes": {
+      "Forest": 6.0,
+      "Grassland": 23.4,
+      "Wetlands": 67.3,
+      "Water Bodies": 2.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (67.3%), Grassland (23.4%), Forest (6.0%), Water Bodies (2.8%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p107",
+    "image": "images/summer_Chabarovsk_p107.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p107",
+    "ground_truth_classes": {
+      "Forest": 6.2,
+      "Grassland": 22.2,
+      "Wetlands": 68.7,
+      "Water Bodies": 2.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (68.7%), Grassland (22.2%), Forest (6.2%), Water Bodies (2.7%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p108",
+    "image": "images/summer_Chabarovsk_p108.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p108",
+    "ground_truth_classes": {
+      "Forest": 32.1,
+      "Grassland": 11.8,
+      "Wetlands": 52.5,
+      "Water Bodies": 3.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (52.5%), Forest (32.1%), Grassland (11.8%), Water Bodies (3.4%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p109",
+    "image": "images/summer_Chabarovsk_p109.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p109",
+    "ground_truth_classes": {
+      "Forest": 5.3,
+      "Grassland": 10.9,
+      "Wetlands": 75.0,
+      "Water Bodies": 8.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (75.0%), Grassland (10.9%), Water Bodies (8.4%), Forest (5.3%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p110",
+    "image": "images/summer_Chabarovsk_p110.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p110",
+    "ground_truth_classes": {
+      "Grassland": 14.9,
+      "Wetlands": 76.1,
+      "Water Bodies": 8.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (76.1%), Grassland (14.9%), Water Bodies (8.3%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p111",
+    "image": "images/summer_Chabarovsk_p111.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p111",
+    "ground_truth_classes": {
+      "Grassland": 12.1,
+      "Wetlands": 82.1,
+      "Water Bodies": 4.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (82.1%), Grassland (12.1%), Water Bodies (4.7%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p112",
+    "image": "images/summer_Chabarovsk_p112.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p112",
+    "ground_truth_classes": {
+      "Grassland": 6.7,
+      "Wetlands": 92.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (92.9%), Grassland (6.7%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p113",
+    "image": "images/summer_Chabarovsk_p113.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p113",
+    "ground_truth_classes": {
+      "Grassland": 7.2,
+      "Wetlands": 87.9,
+      "Water Bodies": 4.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (87.9%), Grassland (7.2%), Water Bodies (4.5%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p114",
+    "image": "images/summer_Chabarovsk_p114.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p114",
+    "ground_truth_classes": {
+      "Shrubland": 1.7,
+      "Grassland": 4.7,
+      "Wetlands": 89.5,
+      "Water Bodies": 3.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (89.5%), Grassland (4.7%), Water Bodies (3.7%), Shrubland (1.7%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p116",
+    "image": "images/summer_Chabarovsk_p116.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p116",
+    "ground_truth_classes": {
+      "Forest": 10.7,
+      "Shrubland": 12.0,
+      "Grassland": 34.0,
+      "Wetlands": 43.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (43.3%), Grassland (34.0%), Shrubland (12.0%), Forest (10.7%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p117",
+    "image": "images/summer_Chabarovsk_p117.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p117",
+    "ground_truth_classes": {
+      "Forest": 11.4,
+      "Shrubland": 13.4,
+      "Grassland": 23.4,
+      "Wetlands": 51.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (51.8%), Grassland (23.4%), Shrubland (13.4%), Forest (11.4%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p118",
+    "image": "images/summer_Chabarovsk_p118.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p118",
+    "ground_truth_classes": {
+      "Forest": 2.4,
+      "Shrubland": 2.1,
+      "Grassland": 48.4,
+      "Wetlands": 46.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Grassland (48.4%), Wetlands (46.9%), Forest (2.4%), Shrubland (2.1%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p119",
+    "image": "images/summer_Chabarovsk_p119.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p119",
+    "ground_truth_classes": {
+      "Forest": 2.4,
+      "Shrubland": 2.3,
+      "Grassland": 38.9,
+      "Wetlands": 56.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (56.3%), Grassland (38.9%), Forest (2.4%), Shrubland (2.3%)."
+      }
+    ]
+  },
+  {
+    "id": "summer_Chabarovsk_p120",
+    "image": "images/summer_Chabarovsk_p120.png",
+    "season": "summer",
+    "scene": "Chabarovsk",
+    "patch_id": "p120",
+    "ground_truth_classes": {
+      "Forest": 3.5,
+      "Shrubland": 2.7,
+      "Grassland": 41.7,
+      "Wetlands": 52.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the Chabarovsk region captured during summer predominantly features verified ground-truth land cover of: Wetlands (52.0%), Grassland (41.7%), Forest (3.5%), Shrubland (2.7%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p100",
+    "image": "images/winter_KippaRing_p100.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p100",
+    "ground_truth_classes": {
+      "Forest": 32.0,
+      "Grassland": 23.4,
+      "Wetlands": 2.1,
+      "Croplands": 31.8,
+      "Urban and Built-up Infrastructure": 10.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Forest (32.0%), Croplands (31.8%), Grassland (23.4%), Urban and Built-up Infrastructure (10.1%), Wetlands (2.1%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p101",
+    "image": "images/winter_KippaRing_p101.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p101",
+    "ground_truth_classes": {
+      "Forest": 69.1,
+      "Grassland": 14.7,
+      "Wetlands": 1.0,
+      "Croplands": 11.2,
+      "Urban and Built-up Infrastructure": 1.7,
+      "Barren Land": 2.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Forest (69.1%), Grassland (14.7%), Croplands (11.2%), Barren Land (2.2%), Urban and Built-up Infrastructure (1.7%), Wetlands (1.0%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p102",
+    "image": "images/winter_KippaRing_p102.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p102",
+    "ground_truth_classes": {
+      "Forest": 94.2,
+      "Grassland": 1.9,
+      "Urban and Built-up Infrastructure": 2.2,
+      "Barren Land": 1.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Forest (94.2%), Urban and Built-up Infrastructure (2.2%), Grassland (1.9%), Barren Land (1.5%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p103",
+    "image": "images/winter_KippaRing_p103.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p103",
+    "ground_truth_classes": {
+      "Forest": 87.4,
+      "Grassland": 6.9,
+      "Croplands": 1.1,
+      "Barren Land": 1.7,
+      "Water Bodies": 1.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Forest (87.4%), Grassland (6.9%), Barren Land (1.7%), Water Bodies (1.6%), Croplands (1.1%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p104",
+    "image": "images/winter_KippaRing_p104.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p104",
+    "ground_truth_classes": {
+      "Forest": 62.2,
+      "Grassland": 18.9,
+      "Wetlands": 3.8,
+      "Croplands": 4.8,
+      "Urban and Built-up Infrastructure": 1.1,
+      "Barren Land": 2.7,
+      "Water Bodies": 6.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Forest (62.2%), Grassland (18.9%), Water Bodies (6.1%), Croplands (4.8%), Wetlands (3.8%), Barren Land (2.7%), Urban and Built-up Infrastructure (1.1%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p105",
+    "image": "images/winter_KippaRing_p105.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p105",
+    "ground_truth_classes": {
+      "Forest": 64.4,
+      "Grassland": 6.0,
+      "Wetlands": 4.8,
+      "Croplands": 5.9,
+      "Urban and Built-up Infrastructure": 2.4,
+      "Barren Land": 1.8,
+      "Water Bodies": 14.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Forest (64.4%), Water Bodies (14.6%), Grassland (6.0%), Croplands (5.9%), Wetlands (4.8%), Urban and Built-up Infrastructure (2.4%), Barren Land (1.8%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p106",
+    "image": "images/winter_KippaRing_p106.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p106",
+    "ground_truth_classes": {
+      "Forest": 79.4,
+      "Grassland": 2.1,
+      "Wetlands": 1.6,
+      "Water Bodies": 16.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Forest (79.4%), Water Bodies (16.0%), Grassland (2.1%), Wetlands (1.6%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p107",
+    "image": "images/winter_KippaRing_p107.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p107",
+    "ground_truth_classes": {
+      "Forest": 29.0,
+      "Barren Land": 3.8,
+      "Water Bodies": 65.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Water Bodies (65.4%), Forest (29.0%), Barren Land (3.8%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p109",
+    "image": "images/winter_KippaRing_p109.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p109",
+    "ground_truth_classes": {
+      "Forest": 10.8,
+      "Grassland": 86.7,
+      "Croplands": 2.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (86.7%), Forest (10.8%), Croplands (2.2%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p110",
+    "image": "images/winter_KippaRing_p110.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p110",
+    "ground_truth_classes": {
+      "Grassland": 99.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (99.0%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p111",
+    "image": "images/winter_KippaRing_p111.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p111",
+    "ground_truth_classes": {
+      "Forest": 2.2,
+      "Grassland": 96.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (96.7%), Forest (2.2%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p112",
+    "image": "images/winter_KippaRing_p112.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p112",
+    "ground_truth_classes": {
+      "Forest": 3.0,
+      "Grassland": 89.0,
+      "Croplands": 4.1,
+      "Water Bodies": 1.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (89.0%), Croplands (4.1%), Forest (3.0%), Water Bodies (1.5%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p113",
+    "image": "images/winter_KippaRing_p113.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p113",
+    "ground_truth_classes": {
+      "Forest": 12.3,
+      "Grassland": 83.0,
+      "Croplands": 3.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (83.0%), Forest (12.3%), Croplands (3.4%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p114",
+    "image": "images/winter_KippaRing_p114.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p114",
+    "ground_truth_classes": {
+      "Forest": 24.7,
+      "Grassland": 71.6,
+      "Croplands": 2.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (71.6%), Forest (24.7%), Croplands (2.2%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p115",
+    "image": "images/winter_KippaRing_p115.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p115",
+    "ground_truth_classes": {
+      "Forest": 34.3,
+      "Grassland": 63.0,
+      "Croplands": 2.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (63.0%), Forest (34.3%), Croplands (2.1%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p116",
+    "image": "images/winter_KippaRing_p116.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p116",
+    "ground_truth_classes": {
+      "Forest": 33.2,
+      "Grassland": 65.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (65.6%), Forest (33.2%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p117",
+    "image": "images/winter_KippaRing_p117.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p117",
+    "ground_truth_classes": {
+      "Forest": 38.7,
+      "Grassland": 58.8,
+      "Croplands": 1.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (58.8%), Forest (38.7%), Croplands (1.9%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p118",
+    "image": "images/winter_KippaRing_p118.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p118",
+    "ground_truth_classes": {
+      "Forest": 12.6,
+      "Grassland": 83.2,
+      "Croplands": 2.1,
+      "Urban and Built-up Infrastructure": 1.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (83.2%), Forest (12.6%), Croplands (2.1%), Urban and Built-up Infrastructure (1.4%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p119",
+    "image": "images/winter_KippaRing_p119.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p119",
+    "ground_truth_classes": {
+      "Forest": 39.1,
+      "Grassland": 53.1,
+      "Croplands": 4.0,
+      "Urban and Built-up Infrastructure": 3.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (53.1%), Forest (39.1%), Croplands (4.0%), Urban and Built-up Infrastructure (3.2%)."
+      }
+    ]
+  },
+  {
+    "id": "winter_KippaRing_p120",
+    "image": "images/winter_KippaRing_p120.png",
+    "season": "winter",
+    "scene": "KippaRing",
+    "patch_id": "p120",
+    "ground_truth_classes": {
+      "Forest": 16.8,
+      "Grassland": 72.0,
+      "Croplands": 8.0,
+      "Urban and Built-up Infrastructure": 1.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the KippaRing region captured during winter predominantly features verified ground-truth land cover of: Grassland (72.0%), Forest (16.8%), Croplands (8.0%), Urban and Built-up Infrastructure (1.9%)."
+      }
+    ]
+  }
+]
