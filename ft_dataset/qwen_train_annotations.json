@@ -1,0 +1,3663 @@
+[
+  {
+    "id": "spring_BlackForest_p100",
+    "image": "images/spring_BlackForest_p100.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p100",
+    "ground_truth_classes": {
+      "Forest": 83.5,
+      "Shrubland": 15.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (83.5%), Shrubland (15.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1000",
+    "image": "images/spring_BlackForest_p1000.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1000",
+    "ground_truth_classes": {
+      "Forest": 65.2,
+      "Shrubland": 2.4,
+      "Grassland": 26.2,
+      "Croplands": 3.9,
+      "Urban and Built-up Infrastructure": 1.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (65.2%), Grassland (26.2%), Croplands (3.9%), Shrubland (2.4%), Urban and Built-up Infrastructure (1.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1001",
+    "image": "images/spring_BlackForest_p1001.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1001",
+    "ground_truth_classes": {
+      "Forest": 44.3,
+      "Shrubland": 1.2,
+      "Grassland": 37.1,
+      "Croplands": 9.8,
+      "Urban and Built-up Infrastructure": 7.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (44.3%), Grassland (37.1%), Croplands (9.8%), Urban and Built-up Infrastructure (7.5%), Shrubland (1.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1002",
+    "image": "images/spring_BlackForest_p1002.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1002",
+    "ground_truth_classes": {
+      "Forest": 31.7,
+      "Grassland": 30.6,
+      "Croplands": 30.3,
+      "Urban and Built-up Infrastructure": 6.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (31.7%), Grassland (30.6%), Croplands (30.3%), Urban and Built-up Infrastructure (6.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1003",
+    "image": "images/spring_BlackForest_p1003.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1003",
+    "ground_truth_classes": {
+      "Forest": 37.5,
+      "Grassland": 27.1,
+      "Croplands": 28.2,
+      "Urban and Built-up Infrastructure": 6.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (37.5%), Croplands (28.2%), Grassland (27.1%), Urban and Built-up Infrastructure (6.5%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1004",
+    "image": "images/spring_BlackForest_p1004.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1004",
+    "ground_truth_classes": {
+      "Forest": 45.7,
+      "Grassland": 21.7,
+      "Croplands": 30.2,
+      "Urban and Built-up Infrastructure": 1.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (45.7%), Croplands (30.2%), Grassland (21.7%), Urban and Built-up Infrastructure (1.5%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1005",
+    "image": "images/spring_BlackForest_p1005.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1005",
+    "ground_truth_classes": {
+      "Forest": 22.9,
+      "Grassland": 16.2,
+      "Croplands": 49.5,
+      "Urban and Built-up Infrastructure": 8.1,
+      "Barren Land": 2.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (49.5%), Forest (22.9%), Grassland (16.2%), Urban and Built-up Infrastructure (8.1%), Barren Land (2.7%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1006",
+    "image": "images/spring_BlackForest_p1006.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1006",
+    "ground_truth_classes": {
+      "Forest": 29.2,
+      "Grassland": 17.6,
+      "Croplands": 47.4,
+      "Urban and Built-up Infrastructure": 5.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (47.4%), Forest (29.2%), Grassland (17.6%), Urban and Built-up Infrastructure (5.6%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1007",
+    "image": "images/spring_BlackForest_p1007.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1007",
+    "ground_truth_classes": {
+      "Forest": 14.1,
+      "Grassland": 27.0,
+      "Croplands": 28.9,
+      "Urban and Built-up Infrastructure": 29.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (29.2%), Croplands (28.9%), Grassland (27.0%), Forest (14.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1008",
+    "image": "images/spring_BlackForest_p1008.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1008",
+    "ground_truth_classes": {
+      "Forest": 58.4,
+      "Grassland": 21.6,
+      "Croplands": 7.4,
+      "Urban and Built-up Infrastructure": 12.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (58.4%), Grassland (21.6%), Urban and Built-up Infrastructure (12.0%), Croplands (7.4%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1009",
+    "image": "images/spring_BlackForest_p1009.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1009",
+    "ground_truth_classes": {
+      "Forest": 26.5,
+      "Grassland": 43.0,
+      "Croplands": 18.8,
+      "Urban and Built-up Infrastructure": 11.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Grassland (43.0%), Forest (26.5%), Croplands (18.8%), Urban and Built-up Infrastructure (11.4%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p101",
+    "image": "images/spring_BlackForest_p101.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p101",
+    "ground_truth_classes": {
+      "Forest": 81.3,
+      "Shrubland": 17.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (81.3%), Shrubland (17.5%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1010",
+    "image": "images/spring_BlackForest_p1010.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1010",
+    "ground_truth_classes": {
+      "Forest": 32.3,
+      "Grassland": 53.5,
+      "Croplands": 8.0,
+      "Urban and Built-up Infrastructure": 5.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Grassland (53.5%), Forest (32.3%), Croplands (8.0%), Urban and Built-up Infrastructure (5.6%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1011",
+    "image": "images/spring_BlackForest_p1011.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1011",
+    "ground_truth_classes": {
+      "Forest": 62.8,
+      "Grassland": 24.9,
+      "Croplands": 6.0,
+      "Urban and Built-up Infrastructure": 5.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (62.8%), Grassland (24.9%), Croplands (6.0%), Urban and Built-up Infrastructure (5.5%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1012",
+    "image": "images/spring_BlackForest_p1012.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1012",
+    "ground_truth_classes": {
+      "Forest": 50.2,
+      "Grassland": 22.9,
+      "Croplands": 9.8,
+      "Urban and Built-up Infrastructure": 16.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (50.2%), Grassland (22.9%), Urban and Built-up Infrastructure (16.4%), Croplands (9.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1013",
+    "image": "images/spring_BlackForest_p1013.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1013",
+    "ground_truth_classes": {
+      "Forest": 82.8,
+      "Grassland": 13.1,
+      "Croplands": 2.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (82.8%), Grassland (13.1%), Croplands (2.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1015",
+    "image": "images/spring_BlackForest_p1015.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1015",
+    "ground_truth_classes": {
+      "Forest": 39.4,
+      "Grassland": 2.9,
+      "Croplands": 43.5,
+      "Urban and Built-up Infrastructure": 6.9,
+      "Water Bodies": 6.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (43.5%), Forest (39.4%), Urban and Built-up Infrastructure (6.9%), Water Bodies (6.6%), Grassland (2.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1016",
+    "image": "images/spring_BlackForest_p1016.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1016",
+    "ground_truth_classes": {
+      "Forest": 43.9,
+      "Grassland": 5.1,
+      "Croplands": 22.2,
+      "Urban and Built-up Infrastructure": 20.7,
+      "Water Bodies": 7.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (43.9%), Croplands (22.2%), Urban and Built-up Infrastructure (20.7%), Water Bodies (7.5%), Grassland (5.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1017",
+    "image": "images/spring_BlackForest_p1017.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1017",
+    "ground_truth_classes": {
+      "Forest": 19.2,
+      "Grassland": 9.7,
+      "Croplands": 32.9,
+      "Urban and Built-up Infrastructure": 38.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (38.0%), Croplands (32.9%), Forest (19.2%), Grassland (9.7%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1018",
+    "image": "images/spring_BlackForest_p1018.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1018",
+    "ground_truth_classes": {
+      "Forest": 52.3,
+      "Grassland": 14.4,
+      "Croplands": 10.2,
+      "Urban and Built-up Infrastructure": 22.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (52.3%), Urban and Built-up Infrastructure (22.8%), Grassland (14.4%), Croplands (10.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1019",
+    "image": "images/spring_BlackForest_p1019.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1019",
+    "ground_truth_classes": {
+      "Forest": 64.5,
+      "Grassland": 16.7,
+      "Croplands": 9.4,
+      "Urban and Built-up Infrastructure": 9.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (64.5%), Grassland (16.7%), Croplands (9.4%), Urban and Built-up Infrastructure (9.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p102",
+    "image": "images/spring_BlackForest_p102.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p102",
+    "ground_truth_classes": {
+      "Forest": 65.3,
+      "Shrubland": 18.9,
+      "Grassland": 6.2,
+      "Croplands": 1.3,
+      "Urban and Built-up Infrastructure": 7.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (65.3%), Shrubland (18.9%), Urban and Built-up Infrastructure (7.7%), Grassland (6.2%), Croplands (1.3%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1020",
+    "image": "images/spring_BlackForest_p1020.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1020",
+    "ground_truth_classes": {
+      "Forest": 5.9,
+      "Grassland": 16.3,
+      "Croplands": 46.4,
+      "Urban and Built-up Infrastructure": 31.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (46.4%), Urban and Built-up Infrastructure (31.3%), Grassland (16.3%), Forest (5.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1021",
+    "image": "images/spring_BlackForest_p1021.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1021",
+    "ground_truth_classes": {
+      "Forest": 15.8,
+      "Grassland": 22.5,
+      "Croplands": 49.9,
+      "Urban and Built-up Infrastructure": 10.4,
+      "Water Bodies": 1.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (49.9%), Grassland (22.5%), Forest (15.8%), Urban and Built-up Infrastructure (10.4%), Water Bodies (1.3%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1022",
+    "image": "images/spring_BlackForest_p1022.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1022",
+    "ground_truth_classes": {
+      "Forest": 25.4,
+      "Grassland": 9.2,
+      "Croplands": 34.7,
+      "Urban and Built-up Infrastructure": 27.6,
+      "Water Bodies": 2.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (34.7%), Urban and Built-up Infrastructure (27.6%), Forest (25.4%), Grassland (9.2%), Water Bodies (2.7%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1023",
+    "image": "images/spring_BlackForest_p1023.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1023",
+    "ground_truth_classes": {
+      "Forest": 21.6,
+      "Grassland": 22.5,
+      "Croplands": 17.2,
+      "Urban and Built-up Infrastructure": 38.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (38.4%), Grassland (22.5%), Forest (21.6%), Croplands (17.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1024",
+    "image": "images/spring_BlackForest_p1024.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1024",
+    "ground_truth_classes": {
+      "Forest": 45.6,
+      "Grassland": 15.5,
+      "Croplands": 10.0,
+      "Urban and Built-up Infrastructure": 29.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (45.6%), Urban and Built-up Infrastructure (29.0%), Grassland (15.5%), Croplands (10.0%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1025",
+    "image": "images/spring_BlackForest_p1025.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1025",
+    "ground_truth_classes": {
+      "Forest": 40.1,
+      "Grassland": 37.7,
+      "Croplands": 17.2,
+      "Urban and Built-up Infrastructure": 4.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (40.1%), Grassland (37.7%), Croplands (17.2%), Urban and Built-up Infrastructure (4.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1026",
+    "image": "images/spring_BlackForest_p1026.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1026",
+    "ground_truth_classes": {
+      "Forest": 82.6,
+      "Grassland": 16.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (82.6%), Grassland (16.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1027",
+    "image": "images/spring_BlackForest_p1027.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1027",
+    "ground_truth_classes": {
+      "Forest": 81.1,
+      "Grassland": 15.6,
+      "Urban and Built-up Infrastructure": 3.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (81.1%), Grassland (15.6%), Urban and Built-up Infrastructure (3.0%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1028",
+    "image": "images/spring_BlackForest_p1028.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1028",
+    "ground_truth_classes": {
+      "Forest": 41.9,
+      "Grassland": 29.3,
+      "Croplands": 15.2,
+      "Urban and Built-up Infrastructure": 13.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (41.9%), Grassland (29.3%), Croplands (15.2%), Urban and Built-up Infrastructure (13.5%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1029",
+    "image": "images/spring_BlackForest_p1029.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1029",
+    "ground_truth_classes": {
+      "Forest": 89.6,
+      "Grassland": 8.4,
+      "Urban and Built-up Infrastructure": 1.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (89.6%), Grassland (8.4%), Urban and Built-up Infrastructure (1.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p103",
+    "image": "images/spring_BlackForest_p103.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p103",
+    "ground_truth_classes": {
+      "Forest": 68.3,
+      "Shrubland": 23.4,
+      "Grassland": 4.4,
+      "Urban and Built-up Infrastructure": 3.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (68.3%), Shrubland (23.4%), Grassland (4.4%), Urban and Built-up Infrastructure (3.6%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1030",
+    "image": "images/spring_BlackForest_p1030.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1030",
+    "ground_truth_classes": {
+      "Forest": 96.9,
+      "Grassland": 2.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (96.9%), Grassland (2.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1031",
+    "image": "images/spring_BlackForest_p1031.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1031",
+    "ground_truth_classes": {
+      "Forest": 96.4,
+      "Grassland": 2.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (96.4%), Grassland (2.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1032",
+    "image": "images/spring_BlackForest_p1032.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1032",
+    "ground_truth_classes": {
+      "Forest": 87.9,
+      "Shrubland": 1.8,
+      "Grassland": 9.2,
+      "Urban and Built-up Infrastructure": 1.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (87.9%), Grassland (9.2%), Shrubland (1.8%), Urban and Built-up Infrastructure (1.0%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1033",
+    "image": "images/spring_BlackForest_p1033.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1033",
+    "ground_truth_classes": {
+      "Forest": 62.8,
+      "Shrubland": 2.0,
+      "Grassland": 33.2,
+      "Urban and Built-up Infrastructure": 1.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (62.8%), Grassland (33.2%), Shrubland (2.0%), Urban and Built-up Infrastructure (1.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1034",
+    "image": "images/spring_BlackForest_p1034.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1034",
+    "ground_truth_classes": {
+      "Forest": 53.4,
+      "Shrubland": 2.1,
+      "Grassland": 34.8,
+      "Croplands": 2.8,
+      "Urban and Built-up Infrastructure": 6.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (53.4%), Grassland (34.8%), Urban and Built-up Infrastructure (6.6%), Croplands (2.8%), Shrubland (2.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1035",
+    "image": "images/spring_BlackForest_p1035.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1035",
+    "ground_truth_classes": {
+      "Forest": 61.0,
+      "Shrubland": 2.6,
+      "Grassland": 26.5,
+      "Urban and Built-up Infrastructure": 9.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (61.0%), Grassland (26.5%), Urban and Built-up Infrastructure (9.6%), Shrubland (2.6%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1036",
+    "image": "images/spring_BlackForest_p1036.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1036",
+    "ground_truth_classes": {
+      "Forest": 44.9,
+      "Shrubland": 1.9,
+      "Grassland": 47.1,
+      "Croplands": 2.6,
+      "Urban and Built-up Infrastructure": 3.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Grassland (47.1%), Forest (44.9%), Urban and Built-up Infrastructure (3.3%), Croplands (2.6%), Shrubland (1.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1037",
+    "image": "images/spring_BlackForest_p1037.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1037",
+    "ground_truth_classes": {
+      "Forest": 29.4,
+      "Grassland": 43.9,
+      "Croplands": 5.5,
+      "Urban and Built-up Infrastructure": 20.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Grassland (43.9%), Forest (29.4%), Urban and Built-up Infrastructure (20.0%), Croplands (5.5%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1038",
+    "image": "images/spring_BlackForest_p1038.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1038",
+    "ground_truth_classes": {
+      "Forest": 50.7,
+      "Shrubland": 1.1,
+      "Grassland": 24.2,
+      "Croplands": 3.2,
+      "Urban and Built-up Infrastructure": 20.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (50.7%), Grassland (24.2%), Urban and Built-up Infrastructure (20.6%), Croplands (3.2%), Shrubland (1.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1039",
+    "image": "images/spring_BlackForest_p1039.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1039",
+    "ground_truth_classes": {
+      "Forest": 57.2,
+      "Shrubland": 1.7,
+      "Grassland": 27.9,
+      "Croplands": 3.2,
+      "Urban and Built-up Infrastructure": 9.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (57.2%), Grassland (27.9%), Urban and Built-up Infrastructure (9.9%), Croplands (3.2%), Shrubland (1.7%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p104",
+    "image": "images/spring_BlackForest_p104.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p104",
+    "ground_truth_classes": {
+      "Forest": 78.8,
+      "Shrubland": 17.9,
+      "Urban and Built-up Infrastructure": 2.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (78.8%), Shrubland (17.9%), Urban and Built-up Infrastructure (2.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1040",
+    "image": "images/spring_BlackForest_p1040.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1040",
+    "ground_truth_classes": {
+      "Forest": 68.9,
+      "Shrubland": 1.8,
+      "Grassland": 18.4,
+      "Croplands": 7.8,
+      "Urban and Built-up Infrastructure": 2.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (68.9%), Grassland (18.4%), Croplands (7.8%), Urban and Built-up Infrastructure (2.8%), Shrubland (1.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1041",
+    "image": "images/spring_BlackForest_p1041.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1041",
+    "ground_truth_classes": {
+      "Forest": 36.9,
+      "Grassland": 23.0,
+      "Croplands": 33.7,
+      "Urban and Built-up Infrastructure": 6.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (36.9%), Croplands (33.7%), Grassland (23.0%), Urban and Built-up Infrastructure (6.0%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1042",
+    "image": "images/spring_BlackForest_p1042.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1042",
+    "ground_truth_classes": {
+      "Forest": 38.8,
+      "Grassland": 23.3,
+      "Croplands": 32.9,
+      "Urban and Built-up Infrastructure": 4.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (38.8%), Croplands (32.9%), Grassland (23.3%), Urban and Built-up Infrastructure (4.5%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1043",
+    "image": "images/spring_BlackForest_p1043.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1043",
+    "ground_truth_classes": {
+      "Forest": 29.6,
+      "Grassland": 25.8,
+      "Croplands": 26.3,
+      "Urban and Built-up Infrastructure": 17.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (29.6%), Croplands (26.3%), Grassland (25.8%), Urban and Built-up Infrastructure (17.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1044",
+    "image": "images/spring_BlackForest_p1044.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1044",
+    "ground_truth_classes": {
+      "Forest": 37.3,
+      "Grassland": 17.0,
+      "Croplands": 43.2,
+      "Urban and Built-up Infrastructure": 2.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (43.2%), Forest (37.3%), Grassland (17.0%), Urban and Built-up Infrastructure (2.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1045",
+    "image": "images/spring_BlackForest_p1045.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1045",
+    "ground_truth_classes": {
+      "Forest": 49.4,
+      "Grassland": 16.9,
+      "Croplands": 29.0,
+      "Urban and Built-up Infrastructure": 3.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (49.4%), Croplands (29.0%), Grassland (16.9%), Urban and Built-up Infrastructure (3.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1046",
+    "image": "images/spring_BlackForest_p1046.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1046",
+    "ground_truth_classes": {
+      "Forest": 28.8,
+      "Grassland": 21.1,
+      "Croplands": 32.1,
+      "Urban and Built-up Infrastructure": 16.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (32.1%), Forest (28.8%), Grassland (21.1%), Urban and Built-up Infrastructure (16.5%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1047",
+    "image": "images/spring_BlackForest_p1047.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1047",
+    "ground_truth_classes": {
+      "Forest": 53.7,
+      "Grassland": 22.2,
+      "Croplands": 15.7,
+      "Urban and Built-up Infrastructure": 6.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (53.7%), Grassland (22.2%), Croplands (15.7%), Urban and Built-up Infrastructure (6.7%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1048",
+    "image": "images/spring_BlackForest_p1048.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1048",
+    "ground_truth_classes": {
+      "Forest": 41.0,
+      "Grassland": 33.2,
+      "Croplands": 10.5,
+      "Urban and Built-up Infrastructure": 14.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (41.0%), Grassland (33.2%), Urban and Built-up Infrastructure (14.2%), Croplands (10.5%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1049",
+    "image": "images/spring_BlackForest_p1049.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1049",
+    "ground_truth_classes": {
+      "Forest": 48.8,
+      "Grassland": 30.2,
+      "Croplands": 15.7,
+      "Urban and Built-up Infrastructure": 4.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (48.8%), Grassland (30.2%), Croplands (15.7%), Urban and Built-up Infrastructure (4.6%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p105",
+    "image": "images/spring_BlackForest_p105.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p105",
+    "ground_truth_classes": {
+      "Forest": 90.9,
+      "Shrubland": 5.4,
+      "Grassland": 2.2,
+      "Urban and Built-up Infrastructure": 1.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (90.9%), Shrubland (5.4%), Grassland (2.2%), Urban and Built-up Infrastructure (1.3%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1050",
+    "image": "images/spring_BlackForest_p1050.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1050",
+    "ground_truth_classes": {
+      "Forest": 57.6,
+      "Grassland": 17.7,
+      "Croplands": 8.9,
+      "Urban and Built-up Infrastructure": 15.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (57.6%), Grassland (17.7%), Urban and Built-up Infrastructure (15.1%), Croplands (8.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1051",
+    "image": "images/spring_BlackForest_p1051.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1051",
+    "ground_truth_classes": {
+      "Forest": 38.5,
+      "Grassland": 54.9,
+      "Croplands": 4.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Grassland (54.9%), Forest (38.5%), Croplands (4.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1052",
+    "image": "images/spring_BlackForest_p1052.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1052",
+    "ground_truth_classes": {
+      "Forest": 56.2,
+      "Grassland": 26.7,
+      "Croplands": 8.4,
+      "Urban and Built-up Infrastructure": 7.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (56.2%), Grassland (26.7%), Croplands (8.4%), Urban and Built-up Infrastructure (7.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1054",
+    "image": "images/spring_BlackForest_p1054.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1054",
+    "ground_truth_classes": {
+      "Forest": 34.7,
+      "Grassland": 2.1,
+      "Croplands": 47.0,
+      "Urban and Built-up Infrastructure": 8.2,
+      "Water Bodies": 6.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (47.0%), Forest (34.7%), Urban and Built-up Infrastructure (8.2%), Water Bodies (6.7%), Grassland (2.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1055",
+    "image": "images/spring_BlackForest_p1055.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1055",
+    "ground_truth_classes": {
+      "Forest": 31.1,
+      "Grassland": 9.6,
+      "Croplands": 27.5,
+      "Urban and Built-up Infrastructure": 19.9,
+      "Water Bodies": 11.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (31.1%), Croplands (27.5%), Urban and Built-up Infrastructure (19.9%), Water Bodies (11.2%), Grassland (9.6%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1056",
+    "image": "images/spring_BlackForest_p1056.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1056",
+    "ground_truth_classes": {
+      "Forest": 14.8,
+      "Grassland": 8.7,
+      "Croplands": 21.4,
+      "Urban and Built-up Infrastructure": 54.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (54.9%), Croplands (21.4%), Forest (14.8%), Grassland (8.7%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1057",
+    "image": "images/spring_BlackForest_p1057.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1057",
+    "ground_truth_classes": {
+      "Forest": 42.6,
+      "Grassland": 17.7,
+      "Croplands": 11.7,
+      "Urban and Built-up Infrastructure": 27.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (42.6%), Urban and Built-up Infrastructure (27.8%), Grassland (17.7%), Croplands (11.7%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1058",
+    "image": "images/spring_BlackForest_p1058.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1058",
+    "ground_truth_classes": {
+      "Forest": 47.5,
+      "Grassland": 23.0,
+      "Croplands": 13.8,
+      "Urban and Built-up Infrastructure": 15.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (47.5%), Grassland (23.0%), Urban and Built-up Infrastructure (15.6%), Croplands (13.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1059",
+    "image": "images/spring_BlackForest_p1059.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1059",
+    "ground_truth_classes": {
+      "Forest": 3.2,
+      "Grassland": 10.0,
+      "Croplands": 54.5,
+      "Urban and Built-up Infrastructure": 32.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (54.5%), Urban and Built-up Infrastructure (32.3%), Grassland (10.0%), Forest (3.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p106",
+    "image": "images/spring_BlackForest_p106.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p106",
+    "ground_truth_classes": {
+      "Forest": 77.7,
+      "Shrubland": 8.7,
+      "Grassland": 7.7,
+      "Croplands": 2.1,
+      "Urban and Built-up Infrastructure": 3.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (77.7%), Shrubland (8.7%), Grassland (7.7%), Urban and Built-up Infrastructure (3.7%), Croplands (2.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1060",
+    "image": "images/spring_BlackForest_p1060.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1060",
+    "ground_truth_classes": {
+      "Forest": 14.8,
+      "Grassland": 28.3,
+      "Croplands": 38.0,
+      "Urban and Built-up Infrastructure": 18.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Croplands (38.0%), Grassland (28.3%), Urban and Built-up Infrastructure (18.7%), Forest (14.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1061",
+    "image": "images/spring_BlackForest_p1061.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1061",
+    "ground_truth_classes": {
+      "Forest": 75.5,
+      "Grassland": 8.0,
+      "Croplands": 8.8,
+      "Urban and Built-up Infrastructure": 7.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (75.5%), Croplands (8.8%), Grassland (8.0%), Urban and Built-up Infrastructure (7.6%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1062",
+    "image": "images/spring_BlackForest_p1062.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1062",
+    "ground_truth_classes": {
+      "Forest": 62.2,
+      "Grassland": 10.4,
+      "Croplands": 24.5,
+      "Urban and Built-up Infrastructure": 2.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (62.2%), Croplands (24.5%), Grassland (10.4%), Urban and Built-up Infrastructure (2.9%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1063",
+    "image": "images/spring_BlackForest_p1063.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1063",
+    "ground_truth_classes": {
+      "Forest": 17.2,
+      "Grassland": 24.7,
+      "Croplands": 25.3,
+      "Urban and Built-up Infrastructure": 32.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (32.3%), Croplands (25.3%), Grassland (24.7%), Forest (17.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1064",
+    "image": "images/spring_BlackForest_p1064.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1064",
+    "ground_truth_classes": {
+      "Forest": 36.2,
+      "Grassland": 25.7,
+      "Croplands": 18.7,
+      "Urban and Built-up Infrastructure": 19.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (36.2%), Grassland (25.7%), Urban and Built-up Infrastructure (19.3%), Croplands (18.7%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1065",
+    "image": "images/spring_BlackForest_p1065.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1065",
+    "ground_truth_classes": {
+      "Forest": 77.0,
+      "Grassland": 13.8,
+      "Urban and Built-up Infrastructure": 8.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (77.0%), Grassland (13.8%), Urban and Built-up Infrastructure (8.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1066",
+    "image": "images/spring_BlackForest_p1066.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1066",
+    "ground_truth_classes": {
+      "Forest": 36.4,
+      "Grassland": 20.7,
+      "Croplands": 9.4,
+      "Urban and Built-up Infrastructure": 33.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (36.4%), Urban and Built-up Infrastructure (33.2%), Grassland (20.7%), Croplands (9.4%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1067",
+    "image": "images/spring_BlackForest_p1067.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1067",
+    "ground_truth_classes": {
+      "Forest": 70.6,
+      "Grassland": 24.2,
+      "Croplands": 2.8,
+      "Urban and Built-up Infrastructure": 2.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (70.6%), Grassland (24.2%), Croplands (2.8%), Urban and Built-up Infrastructure (2.0%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1068",
+    "image": "images/spring_BlackForest_p1068.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1068",
+    "ground_truth_classes": {
+      "Forest": 74.1,
+      "Grassland": 20.8,
+      "Croplands": 1.3,
+      "Urban and Built-up Infrastructure": 3.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (74.1%), Grassland (20.8%), Urban and Built-up Infrastructure (3.5%), Croplands (1.3%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1069",
+    "image": "images/spring_BlackForest_p1069.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1069",
+    "ground_truth_classes": {
+      "Forest": 75.0,
+      "Grassland": 21.3,
+      "Urban and Built-up Infrastructure": 3.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (75.0%), Grassland (21.3%), Urban and Built-up Infrastructure (3.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p107",
+    "image": "images/spring_BlackForest_p107.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p107",
+    "ground_truth_classes": {
+      "Forest": 88.0,
+      "Shrubland": 8.8,
+      "Grassland": 2.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (88.0%), Shrubland (8.8%), Grassland (2.4%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1070",
+    "image": "images/spring_BlackForest_p1070.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1070",
+    "ground_truth_classes": {
+      "Forest": 90.1,
+      "Grassland": 9.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (90.1%), Grassland (9.2%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1071",
+    "image": "images/spring_BlackForest_p1071.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1071",
+    "ground_truth_classes": {
+      "Forest": 90.1,
+      "Grassland": 7.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (90.1%), Grassland (7.8%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1072",
+    "image": "images/spring_BlackForest_p1072.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1072",
+    "ground_truth_classes": {
+      "Forest": 61.3,
+      "Shrubland": 1.6,
+      "Grassland": 33.6,
+      "Croplands": 1.1,
+      "Urban and Built-up Infrastructure": 2.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Forest (61.3%), Grassland (33.6%), Urban and Built-up Infrastructure (2.4%), Shrubland (1.6%), Croplands (1.1%)."
+      }
+    ]
+  },
+  {
+    "id": "spring_BlackForest_p1073",
+    "image": "images/spring_BlackForest_p1073.png",
+    "season": "spring",
+    "scene": "BlackForest",
+    "patch_id": "p1073",
+    "ground_truth_classes": {
+      "Forest": 40.6,
+      "Shrubland": 1.4,
+      "Grassland": 44.0,
+      "Croplands": 4.3,
+      "Urban and Built-up Infrastructure": 9.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the BlackForest region captured during spring predominantly features verified ground-truth land cover of: Grassland (44.0%), Forest (40.6%), Urban and Built-up Infrastructure (9.5%), Croplands (4.3%), Shrubland (1.4%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p100",
+    "image": "images/autumn_CapeTown_p100.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p100",
+    "ground_truth_classes": {
+      "Shrubland": 81.7,
+      "Grassland": 12.1,
+      "Croplands": 5.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (81.7%), Grassland (12.1%), Croplands (5.5%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1001",
+    "image": "images/autumn_CapeTown_p1001.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1001",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1002",
+    "image": "images/autumn_CapeTown_p1002.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1002",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1003",
+    "image": "images/autumn_CapeTown_p1003.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1003",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1004",
+    "image": "images/autumn_CapeTown_p1004.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1004",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1005",
+    "image": "images/autumn_CapeTown_p1005.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1005",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1006",
+    "image": "images/autumn_CapeTown_p1006.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1006",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1007",
+    "image": "images/autumn_CapeTown_p1007.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1007",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1008",
+    "image": "images/autumn_CapeTown_p1008.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1008",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1009",
+    "image": "images/autumn_CapeTown_p1009.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1009",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p101",
+    "image": "images/autumn_CapeTown_p101.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p101",
+    "ground_truth_classes": {
+      "Shrubland": 40.9,
+      "Grassland": 9.7,
+      "Croplands": 40.1,
+      "Urban and Built-up Infrastructure": 6.9,
+      "Barren Land": 1.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (40.9%), Croplands (40.1%), Grassland (9.7%), Urban and Built-up Infrastructure (6.9%), Barren Land (1.9%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1010",
+    "image": "images/autumn_CapeTown_p1010.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1010",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1011",
+    "image": "images/autumn_CapeTown_p1011.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1011",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1012",
+    "image": "images/autumn_CapeTown_p1012.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1012",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1013",
+    "image": "images/autumn_CapeTown_p1013.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1013",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1014",
+    "image": "images/autumn_CapeTown_p1014.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1014",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1015",
+    "image": "images/autumn_CapeTown_p1015.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1015",
+    "ground_truth_classes": {
+      "Forest": 1.7,
+      "Shrubland": 20.6,
+      "Barren Land": 21.0,
+      "Water Bodies": 55.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (55.9%), Barren Land (21.0%), Shrubland (20.6%), Forest (1.7%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1016",
+    "image": "images/autumn_CapeTown_p1016.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1016",
+    "ground_truth_classes": {
+      "Forest": 8.4,
+      "Shrubland": 45.4,
+      "Urban and Built-up Infrastructure": 15.1,
+      "Barren Land": 17.5,
+      "Water Bodies": 12.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (45.4%), Barren Land (17.5%), Urban and Built-up Infrastructure (15.1%), Water Bodies (12.3%), Forest (8.4%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1017",
+    "image": "images/autumn_CapeTown_p1017.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1017",
+    "ground_truth_classes": {
+      "Forest": 3.4,
+      "Shrubland": 45.2,
+      "Urban and Built-up Infrastructure": 15.9,
+      "Barren Land": 28.5,
+      "Water Bodies": 6.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (45.2%), Barren Land (28.5%), Urban and Built-up Infrastructure (15.9%), Water Bodies (6.5%), Forest (3.4%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1018",
+    "image": "images/autumn_CapeTown_p1018.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1018",
+    "ground_truth_classes": {
+      "Forest": 1.8,
+      "Shrubland": 63.0,
+      "Croplands": 22.4,
+      "Urban and Built-up Infrastructure": 1.4,
+      "Barren Land": 10.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (63.0%), Croplands (22.4%), Barren Land (10.9%), Forest (1.8%), Urban and Built-up Infrastructure (1.4%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1019",
+    "image": "images/autumn_CapeTown_p1019.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1019",
+    "ground_truth_classes": {
+      "Forest": 10.4,
+      "Shrubland": 17.6,
+      "Grassland": 2.7,
+      "Croplands": 45.5,
+      "Urban and Built-up Infrastructure": 21.7,
+      "Barren Land": 1.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (45.5%), Urban and Built-up Infrastructure (21.7%), Shrubland (17.6%), Forest (10.4%), Grassland (2.7%), Barren Land (1.5%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p102",
+    "image": "images/autumn_CapeTown_p102.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p102",
+    "ground_truth_classes": {
+      "Shrubland": 55.9,
+      "Grassland": 10.6,
+      "Croplands": 22.6,
+      "Urban and Built-up Infrastructure": 9.7,
+      "Barren Land": 1.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (55.9%), Croplands (22.6%), Grassland (10.6%), Urban and Built-up Infrastructure (9.7%), Barren Land (1.1%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1020",
+    "image": "images/autumn_CapeTown_p1020.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1020",
+    "ground_truth_classes": {
+      "Forest": 3.9,
+      "Shrubland": 6.0,
+      "Grassland": 6.5,
+      "Croplands": 3.7,
+      "Urban and Built-up Infrastructure": 77.0,
+      "Barren Land": 2.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (77.0%), Grassland (6.5%), Shrubland (6.0%), Forest (3.9%), Croplands (3.7%), Barren Land (2.5%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1021",
+    "image": "images/autumn_CapeTown_p1021.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1021",
+    "ground_truth_classes": {
+      "Shrubland": 6.0,
+      "Grassland": 7.3,
+      "Wetlands": 2.3,
+      "Croplands": 6.0,
+      "Urban and Built-up Infrastructure": 65.9,
+      "Barren Land": 8.8,
+      "Water Bodies": 3.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (65.9%), Barren Land (8.8%), Grassland (7.3%), Shrubland (6.0%), Croplands (6.0%), Water Bodies (3.4%), Wetlands (2.3%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1022",
+    "image": "images/autumn_CapeTown_p1022.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1022",
+    "ground_truth_classes": {
+      "Shrubland": 2.8,
+      "Grassland": 7.8,
+      "Croplands": 2.9,
+      "Urban and Built-up Infrastructure": 75.6,
+      "Barren Land": 10.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (75.6%), Barren Land (10.2%), Grassland (7.8%), Croplands (2.9%), Shrubland (2.8%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1023",
+    "image": "images/autumn_CapeTown_p1023.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1023",
+    "ground_truth_classes": {
+      "Shrubland": 6.1,
+      "Grassland": 6.7,
+      "Wetlands": 1.2,
+      "Croplands": 31.8,
+      "Urban and Built-up Infrastructure": 33.6,
+      "Barren Land": 20.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (33.6%), Croplands (31.8%), Barren Land (20.7%), Grassland (6.7%), Shrubland (6.1%), Wetlands (1.2%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1024",
+    "image": "images/autumn_CapeTown_p1024.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1024",
+    "ground_truth_classes": {
+      "Shrubland": 8.4,
+      "Grassland": 29.6,
+      "Croplands": 25.8,
+      "Urban and Built-up Infrastructure": 19.7,
+      "Barren Land": 15.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Grassland (29.6%), Croplands (25.8%), Urban and Built-up Infrastructure (19.7%), Barren Land (15.8%), Shrubland (8.4%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1025",
+    "image": "images/autumn_CapeTown_p1025.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1025",
+    "ground_truth_classes": {
+      "Shrubland": 2.5,
+      "Grassland": 7.3,
+      "Croplands": 3.8,
+      "Urban and Built-up Infrastructure": 74.8,
+      "Barren Land": 11.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (74.8%), Barren Land (11.2%), Grassland (7.3%), Croplands (3.8%), Shrubland (2.5%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1026",
+    "image": "images/autumn_CapeTown_p1026.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1026",
+    "ground_truth_classes": {
+      "Shrubland": 1.3,
+      "Grassland": 2.9,
+      "Croplands": 4.6,
+      "Urban and Built-up Infrastructure": 77.5,
+      "Barren Land": 13.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (77.5%), Barren Land (13.7%), Croplands (4.6%), Grassland (2.9%), Shrubland (1.3%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1027",
+    "image": "images/autumn_CapeTown_p1027.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1027",
+    "ground_truth_classes": {
+      "Forest": 3.1,
+      "Shrubland": 41.4,
+      "Grassland": 1.9,
+      "Wetlands": 1.8,
+      "Croplands": 4.0,
+      "Urban and Built-up Infrastructure": 36.7,
+      "Barren Land": 11.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (41.4%), Urban and Built-up Infrastructure (36.7%), Barren Land (11.1%), Croplands (4.0%), Forest (3.1%), Grassland (1.9%), Wetlands (1.8%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1028",
+    "image": "images/autumn_CapeTown_p1028.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1028",
+    "ground_truth_classes": {
+      "Shrubland": 2.7,
+      "Grassland": 5.0,
+      "Wetlands": 3.2,
+      "Croplands": 10.0,
+      "Urban and Built-up Infrastructure": 67.6,
+      "Barren Land": 11.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (67.6%), Barren Land (11.6%), Croplands (10.0%), Grassland (5.0%), Wetlands (3.2%), Shrubland (2.7%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1029",
+    "image": "images/autumn_CapeTown_p1029.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1029",
+    "ground_truth_classes": {
+      "Shrubland": 19.5,
+      "Grassland": 10.6,
+      "Wetlands": 15.7,
+      "Croplands": 15.3,
+      "Urban and Built-up Infrastructure": 32.3,
+      "Barren Land": 5.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (32.3%), Shrubland (19.5%), Wetlands (15.7%), Croplands (15.3%), Grassland (10.6%), Barren Land (5.9%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p103",
+    "image": "images/autumn_CapeTown_p103.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p103",
+    "ground_truth_classes": {
+      "Shrubland": 65.1,
+      "Grassland": 17.0,
+      "Croplands": 17.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (65.1%), Croplands (17.1%), Grassland (17.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1030",
+    "image": "images/autumn_CapeTown_p1030.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1030",
+    "ground_truth_classes": {
+      "Shrubland": 19.5,
+      "Grassland": 27.5,
+      "Wetlands": 7.1,
+      "Croplands": 22.9,
+      "Urban and Built-up Infrastructure": 16.9,
+      "Barren Land": 5.8
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Grassland (27.5%), Croplands (22.9%), Shrubland (19.5%), Urban and Built-up Infrastructure (16.9%), Wetlands (7.1%), Barren Land (5.8%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1031",
+    "image": "images/autumn_CapeTown_p1031.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1031",
+    "ground_truth_classes": {
+      "Shrubland": 6.8,
+      "Grassland": 19.9,
+      "Wetlands": 1.7,
+      "Croplands": 44.5,
+      "Urban and Built-up Infrastructure": 17.6,
+      "Barren Land": 7.0,
+      "Water Bodies": 2.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (44.5%), Grassland (19.9%), Urban and Built-up Infrastructure (17.6%), Barren Land (7.0%), Shrubland (6.8%), Water Bodies (2.2%), Wetlands (1.7%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1032",
+    "image": "images/autumn_CapeTown_p1032.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1032",
+    "ground_truth_classes": {
+      "Shrubland": 4.8,
+      "Grassland": 6.2,
+      "Wetlands": 1.5,
+      "Croplands": 80.2,
+      "Urban and Built-up Infrastructure": 2.3,
+      "Barren Land": 4.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (80.2%), Grassland (6.2%), Shrubland (4.8%), Barren Land (4.1%), Urban and Built-up Infrastructure (2.3%), Wetlands (1.5%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1033",
+    "image": "images/autumn_CapeTown_p1033.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1033",
+    "ground_truth_classes": {
+      "Shrubland": 4.9,
+      "Grassland": 2.2,
+      "Wetlands": 1.6,
+      "Croplands": 81.3,
+      "Urban and Built-up Infrastructure": 8.2,
+      "Barren Land": 1.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (81.3%), Urban and Built-up Infrastructure (8.2%), Shrubland (4.9%), Grassland (2.2%), Wetlands (1.6%), Barren Land (1.2%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1034",
+    "image": "images/autumn_CapeTown_p1034.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1034",
+    "ground_truth_classes": {
+      "Forest": 7.9,
+      "Shrubland": 14.1,
+      "Croplands": 72.7,
+      "Urban and Built-up Infrastructure": 2.2,
+      "Barren Land": 1.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (72.7%), Shrubland (14.1%), Forest (7.9%), Urban and Built-up Infrastructure (2.2%), Barren Land (1.3%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1035",
+    "image": "images/autumn_CapeTown_p1035.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1035",
+    "ground_truth_classes": {
+      "Forest": 28.8,
+      "Shrubland": 48.8,
+      "Croplands": 15.7,
+      "Barren Land": 4.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (48.8%), Forest (28.8%), Croplands (15.7%), Barren Land (4.6%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1036",
+    "image": "images/autumn_CapeTown_p1036.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1036",
+    "ground_truth_classes": {
+      "Forest": 40.8,
+      "Shrubland": 45.7,
+      "Grassland": 1.4,
+      "Wetlands": 1.3,
+      "Croplands": 7.2,
+      "Barren Land": 3.3
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (45.7%), Forest (40.8%), Croplands (7.2%), Barren Land (3.3%), Grassland (1.4%), Wetlands (1.3%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1037",
+    "image": "images/autumn_CapeTown_p1037.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1037",
+    "ground_truth_classes": {
+      "Forest": 31.0,
+      "Shrubland": 35.4,
+      "Grassland": 2.1,
+      "Wetlands": 3.0,
+      "Croplands": 22.4,
+      "Urban and Built-up Infrastructure": 1.2,
+      "Barren Land": 2.2,
+      "Water Bodies": 2.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (35.4%), Forest (31.0%), Croplands (22.4%), Wetlands (3.0%), Water Bodies (2.6%), Barren Land (2.2%), Grassland (2.1%), Urban and Built-up Infrastructure (1.2%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1038",
+    "image": "images/autumn_CapeTown_p1038.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1038",
+    "ground_truth_classes": {
+      "Forest": 8.0,
+      "Shrubland": 55.6,
+      "Grassland": 3.3,
+      "Wetlands": 3.4,
+      "Croplands": 15.2,
+      "Urban and Built-up Infrastructure": 4.6,
+      "Barren Land": 10.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (55.6%), Croplands (15.2%), Barren Land (10.0%), Forest (8.0%), Urban and Built-up Infrastructure (4.6%), Wetlands (3.4%), Grassland (3.3%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p104",
+    "image": "images/autumn_CapeTown_p104.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p104",
+    "ground_truth_classes": {
+      "Shrubland": 28.3,
+      "Grassland": 13.3,
+      "Croplands": 54.5,
+      "Barren Land": 3.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (54.5%), Shrubland (28.3%), Grassland (13.3%), Barren Land (3.2%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1041",
+    "image": "images/autumn_CapeTown_p1041.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1041",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1042",
+    "image": "images/autumn_CapeTown_p1042.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1042",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1043",
+    "image": "images/autumn_CapeTown_p1043.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1043",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1044",
+    "image": "images/autumn_CapeTown_p1044.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1044",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1045",
+    "image": "images/autumn_CapeTown_p1045.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1045",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1046",
+    "image": "images/autumn_CapeTown_p1046.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1046",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1047",
+    "image": "images/autumn_CapeTown_p1047.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1047",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1048",
+    "image": "images/autumn_CapeTown_p1048.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1048",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1049",
+    "image": "images/autumn_CapeTown_p1049.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1049",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p105",
+    "image": "images/autumn_CapeTown_p105.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p105",
+    "ground_truth_classes": {
+      "Shrubland": 50.5,
+      "Grassland": 17.1,
+      "Croplands": 25.0,
+      "Barren Land": 6.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (50.5%), Croplands (25.0%), Grassland (17.1%), Barren Land (6.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1050",
+    "image": "images/autumn_CapeTown_p1050.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1050",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1051",
+    "image": "images/autumn_CapeTown_p1051.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1051",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1052",
+    "image": "images/autumn_CapeTown_p1052.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1052",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1053",
+    "image": "images/autumn_CapeTown_p1053.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1053",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1054",
+    "image": "images/autumn_CapeTown_p1054.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1054",
+    "ground_truth_classes": {
+      "Water Bodies": 100.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (100.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1055",
+    "image": "images/autumn_CapeTown_p1055.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1055",
+    "ground_truth_classes": {
+      "Water Bodies": 99.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (99.4%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1056",
+    "image": "images/autumn_CapeTown_p1056.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1056",
+    "ground_truth_classes": {
+      "Shrubland": 6.0,
+      "Barren Land": 6.5,
+      "Water Bodies": 85.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (85.9%), Barren Land (6.5%), Shrubland (6.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1057",
+    "image": "images/autumn_CapeTown_p1057.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1057",
+    "ground_truth_classes": {
+      "Forest": 2.0,
+      "Shrubland": 46.2,
+      "Urban and Built-up Infrastructure": 3.4,
+      "Barren Land": 23.6,
+      "Water Bodies": 24.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (46.2%), Water Bodies (24.0%), Barren Land (23.6%), Urban and Built-up Infrastructure (3.4%), Forest (2.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1058",
+    "image": "images/autumn_CapeTown_p1058.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1058",
+    "ground_truth_classes": {
+      "Forest": 3.7,
+      "Shrubland": 75.0,
+      "Croplands": 7.6,
+      "Urban and Built-up Infrastructure": 1.5,
+      "Barren Land": 11.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (75.0%), Barren Land (11.7%), Croplands (7.6%), Forest (3.7%), Urban and Built-up Infrastructure (1.5%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1059",
+    "image": "images/autumn_CapeTown_p1059.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1059",
+    "ground_truth_classes": {
+      "Forest": 6.5,
+      "Shrubland": 27.4,
+      "Grassland": 14.7,
+      "Croplands": 19.6,
+      "Urban and Built-up Infrastructure": 24.0,
+      "Barren Land": 6.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Shrubland (27.4%), Urban and Built-up Infrastructure (24.0%), Croplands (19.6%), Grassland (14.7%), Barren Land (6.9%), Forest (6.5%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p106",
+    "image": "images/autumn_CapeTown_p106.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p106",
+    "ground_truth_classes": {
+      "Shrubland": 35.5,
+      "Grassland": 41.6,
+      "Croplands": 17.9,
+      "Barren Land": 4.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Grassland (41.6%), Shrubland (35.5%), Croplands (17.9%), Barren Land (4.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1060",
+    "image": "images/autumn_CapeTown_p1060.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1060",
+    "ground_truth_classes": {
+      "Forest": 2.6,
+      "Shrubland": 5.2,
+      "Grassland": 11.7,
+      "Wetlands": 1.3,
+      "Croplands": 4.2,
+      "Urban and Built-up Infrastructure": 60.7,
+      "Barren Land": 13.2,
+      "Water Bodies": 1.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (60.7%), Barren Land (13.2%), Grassland (11.7%), Shrubland (5.2%), Croplands (4.2%), Forest (2.6%), Wetlands (1.3%), Water Bodies (1.2%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1061",
+    "image": "images/autumn_CapeTown_p1061.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1061",
+    "ground_truth_classes": {
+      "Shrubland": 6.0,
+      "Grassland": 3.5,
+      "Wetlands": 1.7,
+      "Croplands": 1.6,
+      "Urban and Built-up Infrastructure": 64.1,
+      "Barren Land": 21.7,
+      "Water Bodies": 1.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (64.1%), Barren Land (21.7%), Shrubland (6.0%), Grassland (3.5%), Wetlands (1.7%), Croplands (1.6%), Water Bodies (1.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1062",
+    "image": "images/autumn_CapeTown_p1062.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1062",
+    "ground_truth_classes": {
+      "Forest": 2.0,
+      "Shrubland": 17.3,
+      "Grassland": 2.8,
+      "Wetlands": 11.3,
+      "Croplands": 4.9,
+      "Urban and Built-up Infrastructure": 13.6,
+      "Barren Land": 15.4,
+      "Water Bodies": 32.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Water Bodies (32.7%), Shrubland (17.3%), Barren Land (15.4%), Urban and Built-up Infrastructure (13.6%), Wetlands (11.3%), Croplands (4.9%), Grassland (2.8%), Forest (2.0%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1063",
+    "image": "images/autumn_CapeTown_p1063.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1063",
+    "ground_truth_classes": {
+      "Shrubland": 15.6,
+      "Grassland": 10.3,
+      "Croplands": 30.0,
+      "Urban and Built-up Infrastructure": 15.0,
+      "Barren Land": 28.4
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (30.0%), Barren Land (28.4%), Shrubland (15.6%), Urban and Built-up Infrastructure (15.0%), Grassland (10.3%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1064",
+    "image": "images/autumn_CapeTown_p1064.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1064",
+    "ground_truth_classes": {
+      "Shrubland": 21.5,
+      "Grassland": 12.1,
+      "Croplands": 6.6,
+      "Urban and Built-up Infrastructure": 15.1,
+      "Barren Land": 44.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Barren Land (44.5%), Shrubland (21.5%), Urban and Built-up Infrastructure (15.1%), Grassland (12.1%), Croplands (6.6%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1065",
+    "image": "images/autumn_CapeTown_p1065.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1065",
+    "ground_truth_classes": {
+      "Shrubland": 14.9,
+      "Grassland": 6.6,
+      "Croplands": 4.4,
+      "Urban and Built-up Infrastructure": 46.5,
+      "Barren Land": 26.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (46.5%), Barren Land (26.5%), Shrubland (14.9%), Grassland (6.6%), Croplands (4.4%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1066",
+    "image": "images/autumn_CapeTown_p1066.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1066",
+    "ground_truth_classes": {
+      "Shrubland": 1.7,
+      "Grassland": 1.9,
+      "Croplands": 3.5,
+      "Urban and Built-up Infrastructure": 74.5,
+      "Barren Land": 18.1
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (74.5%), Barren Land (18.1%), Croplands (3.5%), Grassland (1.9%), Shrubland (1.7%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1067",
+    "image": "images/autumn_CapeTown_p1067.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1067",
+    "ground_truth_classes": {
+      "Shrubland": 17.9,
+      "Grassland": 2.0,
+      "Wetlands": 1.1,
+      "Croplands": 5.5,
+      "Urban and Built-up Infrastructure": 51.7,
+      "Barren Land": 21.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (51.7%), Barren Land (21.9%), Shrubland (17.9%), Croplands (5.5%), Grassland (2.0%), Wetlands (1.1%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1068",
+    "image": "images/autumn_CapeTown_p1068.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1068",
+    "ground_truth_classes": {
+      "Shrubland": 4.8,
+      "Croplands": 3.8,
+      "Urban and Built-up Infrastructure": 68.0,
+      "Barren Land": 21.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (68.0%), Barren Land (21.7%), Shrubland (4.8%), Croplands (3.8%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1069",
+    "image": "images/autumn_CapeTown_p1069.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1069",
+    "ground_truth_classes": {
+      "Shrubland": 9.6,
+      "Wetlands": 2.6,
+      "Croplands": 1.8,
+      "Urban and Built-up Infrastructure": 69.0,
+      "Barren Land": 16.0
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (69.0%), Barren Land (16.0%), Shrubland (9.6%), Wetlands (2.6%), Croplands (1.8%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p107",
+    "image": "images/autumn_CapeTown_p107.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p107",
+    "ground_truth_classes": {
+      "Shrubland": 11.3,
+      "Grassland": 4.9,
+      "Croplands": 81.1,
+      "Urban and Built-up Infrastructure": 2.2
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (81.1%), Shrubland (11.3%), Grassland (4.9%), Urban and Built-up Infrastructure (2.2%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1070",
+    "image": "images/autumn_CapeTown_p1070.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1070",
+    "ground_truth_classes": {
+      "Shrubland": 20.9,
+      "Grassland": 9.4,
+      "Wetlands": 3.2,
+      "Croplands": 34.3,
+      "Urban and Built-up Infrastructure": 10.3,
+      "Barren Land": 21.7
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (34.3%), Barren Land (21.7%), Shrubland (20.9%), Urban and Built-up Infrastructure (10.3%), Grassland (9.4%), Wetlands (3.2%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1071",
+    "image": "images/autumn_CapeTown_p1071.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1071",
+    "ground_truth_classes": {
+      "Shrubland": 10.0,
+      "Grassland": 12.0,
+      "Wetlands": 2.4,
+      "Croplands": 18.0,
+      "Urban and Built-up Infrastructure": 35.0,
+      "Barren Land": 21.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Urban and Built-up Infrastructure (35.0%), Barren Land (21.9%), Croplands (18.0%), Grassland (12.0%), Shrubland (10.0%), Wetlands (2.4%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1072",
+    "image": "images/autumn_CapeTown_p1072.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1072",
+    "ground_truth_classes": {
+      "Shrubland": 20.5,
+      "Grassland": 8.2,
+      "Croplands": 34.9,
+      "Urban and Built-up Infrastructure": 20.5,
+      "Barren Land": 14.9
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (34.9%), Shrubland (20.5%), Urban and Built-up Infrastructure (20.5%), Barren Land (14.9%), Grassland (8.2%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1073",
+    "image": "images/autumn_CapeTown_p1073.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1073",
+    "ground_truth_classes": {
+      "Shrubland": 9.9,
+      "Grassland": 2.1,
+      "Wetlands": 1.9,
+      "Croplands": 40.6,
+      "Urban and Built-up Infrastructure": 37.3,
+      "Barren Land": 7.5
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (40.6%), Urban and Built-up Infrastructure (37.3%), Shrubland (9.9%), Barren Land (7.5%), Grassland (2.1%), Wetlands (1.9%)."
+      }
+    ]
+  },
+  {
+    "id": "autumn_CapeTown_p1074",
+    "image": "images/autumn_CapeTown_p1074.png",
+    "season": "autumn",
+    "scene": "CapeTown",
+    "patch_id": "p1074",
+    "ground_truth_classes": {
+      "Forest": 11.8,
+      "Shrubland": 14.5,
+      "Wetlands": 4.4,
+      "Croplands": 32.9,
+      "Urban and Built-up Infrastructure": 32.1,
+      "Barren Land": 3.6
+    },
+    "conversations": [
+      {
+        "role": "user",
+        "content": "<image>\nIdentify the verified land-cover categories and geographical characteristics visible in this satellite patch."
+      },
+      {
+        "role": "assistant",
+        "content": "This satellite scene from the CapeTown region captured during autumn predominantly features verified ground-truth land cover of: Croplands (32.9%), Urban and Built-up Infrastructure (32.1%), Shrubland (14.5%), Forest (11.8%), Wetlands (4.4%), Barren Land (3.6%)."
+      }
+    ]
+  }
+]
