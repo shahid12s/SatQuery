@@ -1,0 +1,17 @@
+# To run the model (inference)
+torch
+torchvision
+numpy
+scipy
+matplotlib
+pillow
+rasterio
+
+# To run the backend API (api.py)
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Only needed for training (train.py)
+torchgeo
+datasets
