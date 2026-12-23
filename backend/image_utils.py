@@ -1,15 +1,15 @@
 """
-Image validation, GeoTIFF multi-spectral preprocessing, and format conversion
+Image validation, GeoTIFF multi-spectral / SAR preprocessing, and format conversion
 """
 import io
 import os
-from typing import Tuple, Dict, Any
-from PIL import Image
+from typing import Any, Dict, Tuple
 import numpy as np
+from PIL import Image
 from fastapi import UploadFile
 
-from backend.core.config import settings
-from backend.utils.exceptions import InvalidImageException, FileTooLargeException
+from backend.config import settings
+from backend.models import FileTooLargeException, InvalidImageException
 
 # DFC / SEN12MS Standard Class Mapping
 DFC_CLASSES: Dict[int, str] = {
@@ -22,7 +22,7 @@ DFC_CLASSES: Dict[int, str] = {
     7: "Urban and Built-up Infrastructure",
     8: "Snow and Ice",
     9: "Barren Land",
-    10: "Water Bodies"
+    10: "Water Bodies",
 }
 
 
@@ -30,7 +30,6 @@ def stretch_band(band: np.ndarray) -> np.ndarray:
     """
     Apply 2%-98% cumulative contrast stretching to raw multi-spectral / SAR raster bands.
     Converts raw float/uint16 into normalized uint8 range [0, 255].
-    Preserves exact method from dataset_pipeline.py.
     """
     band = band.astype(np.float32)
     valid = np.isfinite(band)
@@ -45,25 +44,19 @@ def stretch_band(band: np.ndarray) -> np.ndarray:
 
 
 async def validate_and_read_image_bytes(file: UploadFile) -> Tuple[bytes, str]:
-    """
-    Validates file presence, filename, extension, and size limits.
-    Returns the raw bytes and lowercase file extension.
-    """
+    """Validate uploaded file presence, extension, and size limit."""
     if not file or not file.filename:
         raise InvalidImageException("No image file provided in upload request.")
 
-    filename = file.filename
-    _, ext = os.path.splitext(filename.lower())
-
+    _, ext = os.path.splitext(file.filename.lower())
     if ext not in settings.ALLOWED_IMAGE_EXTENSIONS:
         allowed = ", ".join(settings.ALLOWED_IMAGE_EXTENSIONS)
         raise InvalidImageException(
             f"Unsupported file format '{ext}'. Supported formats: {allowed}."
         )
 
-    # Read bytes and check size
     contents = await file.read()
-    if not contents or len(contents) == 0:
+    if not contents:
         raise InvalidImageException("Uploaded image file is empty (0 bytes).")
 
     max_bytes = settings.MAX_UPLOAD_SIZE_MB * 1024 * 1024
@@ -76,11 +69,7 @@ async def validate_and_read_image_bytes(file: UploadFile) -> Tuple[bytes, str]:
 
 
 def load_image_to_pil(contents: bytes, ext: str) -> Image.Image:
-    """
-    Decodes uploaded image bytes into a PIL RGB Image.
-    Supports standard web formats (PNG, JPG, WEBP, BMP) and satellite GeoTIFF (.tif, .tiff).
-    """
-    # Try standard Pillow first for common image formats
+    """Decode uploaded image bytes (web formats or Sentinel-2/Sentinel-1 GeoTIFF) into RGB PIL Image."""
     if ext in [".png", ".jpg", ".jpeg", ".webp", ".bmp"]:
         try:
             image = Image.open(io.BytesIO(contents))
@@ -89,10 +78,8 @@ def load_image_to_pil(contents: bytes, ext: str) -> Image.Image:
         except Exception as e:
             raise InvalidImageException(f"Failed to decode image: {str(e)}")
 
-    # For GeoTIFF (.tif, .tiff), use rasterio for scientific band extraction
     if ext in [".tif", ".tiff"]:
         try:
-            import rasterio
             from rasterio.io import MemoryFile
 
             with MemoryFile(contents) as memfile:
@@ -100,29 +87,29 @@ def load_image_to_pil(contents: bytes, ext: str) -> Image.Image:
                     band_count = src.count
                     if band_count >= 4:
                         # Sentinel-2 Optical: Bands 4 (R), 3 (G), 2 (B)
-                        r = stretch_band(src.read(4))
-                        g = stretch_band(src.read(3))
-                        b = stretch_band(src.read(2))
-                        rgb_array = np.dstack([r, g, b])
+                        rgb_array = np.dstack([
+                            stretch_band(src.read(4)),
+                            stretch_band(src.read(3)),
+                            stretch_band(src.read(2)),
+                        ])
                     elif band_count == 3:
-                        r = stretch_band(src.read(1))
-                        g = stretch_band(src.read(2))
-                        b = stretch_band(src.read(3))
-                        rgb_array = np.dstack([r, g, b])
+                        rgb_array = np.dstack([
+                            stretch_band(src.read(1)),
+                            stretch_band(src.read(2)),
+                            stretch_band(src.read(3)),
+                        ])
                     elif band_count == 2:
-                        # Sentinel-1 SAR: VV, VH -> Composite RGB (VV, VH, VV/VH ratio)
-                        vv = stretch_band(src.read(1))
-                        vh = stretch_band(src.read(2))
-                        diff = stretch_band(np.clip(src.read(1).astype(np.float32) - src.read(2).astype(np.float32), -30, 30))
-                        rgb_array = np.dstack([vv, vh, diff])
+                        # Sentinel-1 SAR: VV, VH -> Composite RGB (VV, VH, VV-VH)
+                        b1 = src.read(1)
+                        b2 = src.read(2)
+                        diff = stretch_band(np.clip(b1.astype(np.float32) - b2.astype(np.float32), -30, 30))
+                        rgb_array = np.dstack([stretch_band(b1), stretch_band(b2), diff])
                     else:
-                        # Single band: stretch and replicate to 3-channel
                         band = stretch_band(src.read(1))
                         rgb_array = np.dstack([band, band, band])
 
                     return Image.fromarray(rgb_array).convert("RGB")
         except Exception as e:
-            # Fallback to standard Pillow if rasterio parsing fails
             try:
                 image = Image.open(io.BytesIO(contents))
                 image.load()
@@ -130,7 +117,6 @@ def load_image_to_pil(contents: bytes, ext: str) -> Image.Image:
             except Exception:
                 raise InvalidImageException(f"Failed to process GeoTIFF raster: {str(e)}")
 
-    # Catch-all
     try:
         image = Image.open(io.BytesIO(contents))
         image.load()
@@ -140,15 +126,13 @@ def load_image_to_pil(contents: bytes, ext: str) -> Image.Image:
 
 
 def extract_dfc_raster_statistics(contents: bytes, ext: str) -> Dict[str, Any]:
-    """
-    Parses a single-band or multi-band DFC / SEN12MS land-cover segmentation raster.
-    Computes verified ground-truth class distribution percentages.
-    """
+    """Compute verified ground-truth DFC / SEN12MS class distribution percentages from a GeoTIFF mask."""
     if ext not in [".tif", ".tiff"]:
-        raise InvalidImageException("Land-cover raster statistics require a GeoTIFF (.tif / .tiff) classification mask.")
+        raise InvalidImageException(
+            "Land-cover raster statistics require a GeoTIFF (.tif / .tiff) classification mask."
+        )
 
     try:
-        import rasterio
         from rasterio.io import MemoryFile
 
         with MemoryFile(contents) as memfile:
@@ -156,7 +140,7 @@ def extract_dfc_raster_statistics(contents: bytes, ext: str) -> Dict[str, Any]:
                 mask = src.read(1)
                 total_px = int(mask.size)
                 classes, counts = np.unique(mask, return_counts=True)
-                
+
                 class_pcts: Dict[str, float] = {}
                 classified_px = 0
                 for c, cnt in zip(classes, counts):
@@ -177,7 +161,7 @@ def extract_dfc_raster_statistics(contents: bytes, ext: str) -> Dict[str, Any]:
                     "class_percentages": dict(sorted_classes),
                     "total_pixels": total_px,
                     "classified_pixels": classified_px,
-                    "scene_description": f"Verified land-cover distribution: {desc}."
+                    "scene_description": f"Verified land-cover distribution: {desc}.",
                 }
     except Exception as e:
         raise InvalidImageException(f"Failed to extract land cover raster statistics: {str(e)}")

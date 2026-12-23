@@ -1,4 +1,5 @@
-import React, { useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import {
   Upload,
   MessageSquare,
@@ -10,85 +11,181 @@ import {
   BarChart3,
   Layers,
   GitCompare,
+  RefreshCw,
+  Send,
+  AlertCircle,
 } from 'lucide-react';
 import ModelCard from '../components/ModelCard';
 import StatusBadge from '../components/StatusBadge';
 import { useAnalysis } from '../context/AnalysisContext';
-import { DEMO_MODEL_CATALOG } from '../services/modelService';
-import { determineRoutingDecision } from '../services/analysisService';
-
-const SCENARIOS = [
-  {
-    id: 'optical_vqa',
-    label: 'Optical Image',
-    uploadMode: 'single',
-    name: 'cape_town_s2.png',
-    ext: '.png',
-    question: 'Describe this satellite image.',
-  },
-  {
-    id: 'sar_detect',
-    label: 'SAR Image',
-    uploadMode: 'single',
-    name: 'sentinel1_sar.tif',
-    ext: '.tif',
-    question: 'Detect ships in this SAR image.',
-  },
-  {
-    id: 'mask_lc',
-    label: 'Land-Cover Mask',
-    uploadMode: 'single',
-    name: 'dfc_mask.tif',
-    ext: '.tif',
-    question: 'Describe the land-cover percentages.',
-  },
-  {
-    id: 'change',
-    label: 'Before + After',
-    uploadMode: 'change_detection',
-    name: 'before.png',
-    ext: '.png',
-    question: 'Identify newly constructed buildings.',
-  },
-];
+import { MODEL_DEFINITIONS, fetchModelsStatus, resolveModelStatus } from '../services/modelService';
+import { runAgenticRoute } from '../services/analysisService';
 
 const MODEL_ICONS = {
-  qwen_vl: Cpu,
   grounding_dino: ScanSearch,
+  qwen_vl: Cpu,
   land_cover: BarChart3,
   sar_optical: Layers,
+  change_detection: GitCompare,
 };
 
+const ALL_STATUSES = [
+  'selected',
+  'running',
+  'completed',
+  'failed',
+  'unavailable',
+  'needs_clarification',
+];
+
 export default function AgenticRouter() {
-  const { latestRoutingTrace } = useAnalysis();
-  const [scenario, setScenario] = useState(SCENARIOS[0]);
-  const [question, setQuestion] = useState(SCENARIOS[0].question);
+  const navigate = useNavigate();
+  const {
+    apiConfig,
+    primaryImage,
+    secondaryImage,
+    latestRoutingTrace,
+    setLatestRoutingTrace,
+    setMessages,
+  } = useAnalysis();
 
-  const routing = useMemo(() => {
-    return determineRoutingDecision({
-      question,
-      uploadMode: scenario.uploadMode,
-      primaryImage: { name: scenario.name, ext: scenario.ext },
+  const [liveModels, setLiveModels] = useState(null);
+  const [statusError, setStatusError] = useState('');
+  const [checking, setChecking] = useState(false);
+
+  const [testQuestion, setTestQuestion] = useState('');
+  const [executing, setExecuting] = useState(false);
+
+  const loadLiveStatus = useCallback(async () => {
+    setChecking(true);
+    setStatusError('');
+    try {
+      const res = await fetchModelsStatus(apiConfig.baseUrl);
+      setLiveModels(res.models || null);
+    } catch (err) {
+      setLiveModels(null);
+      setStatusError(err.message || 'Unable to reach FastAPI /api/v1/models/status.');
+    } finally {
+      setChecking(false);
+    }
+  }, [apiConfig.baseUrl]);
+
+  useEffect(() => {
+    loadLiveStatus();
+  }, [loadLiveStatus]);
+
+  const handleRunLiveRoute = async (e) => {
+    e.preventDefault();
+    const q = testQuestion.trim();
+    if (!q || !primaryImage || executing) return;
+
+    setExecuting(true);
+    setLatestRoutingTrace({
+      question: q,
+      detectedIntent: 'routing',
+      selectedModel: 'Agentic Router',
+      reason: 'Submitting to POST /api/v1/route...',
+      status: 'running',
+      finalAnswer: null,
     });
-  }, [question, scenario]);
 
-  const active = latestRoutingTrace || {
-    ...routing,
-    question,
-    stage: 'Demo Preview',
-    status: routing.availability,
+    try {
+      const result = await runAgenticRoute({
+        question: q,
+        primaryImage,
+        secondaryImage,
+        baseUrl: apiConfig.baseUrl,
+        confidenceThreshold: apiConfig.confidenceThreshold,
+      });
+
+      setLatestRoutingTrace({
+        question: result.question,
+        detectedIntent: result.detectedIntent,
+        selectedModel: result.selectedModel,
+        reason: result.reason,
+        status: result.status,
+        extractedPrompt: result.extractedPrompt,
+        overlayPngBase64: result.overlayPngBase64,
+        percentChanged: result.percentChanged,
+        numRegions: result.numRegions,
+        changeConfidence: result.changeConfidence,
+        finalAnswer: result.answer,
+        processingTime: result.processingTime,
+        error: result.error,
+      });
+
+      setMessages((prev) => [
+        ...prev,
+        { id: `u-${Date.now()}`, role: 'user', content: result.question },
+        {
+          id: `a-${Date.now()}`,
+          role: 'assistant',
+          question: result.question,
+          detectedIntent: result.detectedIntent,
+          selectedModel: result.selectedModel,
+          reason: result.reason,
+          status: result.status,
+          content: result.answer,
+          detections: result.detections,
+          imageDimensions: result.imageDimensions,
+          extractedPrompt: result.extractedPrompt,
+          overlayPngBase64: result.overlayPngBase64,
+          percentChanged: result.percentChanged,
+          numRegions: result.numRegions,
+          changeConfidence: result.changeConfidence,
+          processingTime: result.processingTime,
+          error: result.error,
+        },
+      ]);
+      setTestQuestion('');
+    } catch (err) {
+      setLatestRoutingTrace({
+        question: q,
+        detectedIntent: 'unknown',
+        selectedModel: null,
+        reason: 'Backend request failed.',
+        status: 'failed',
+        finalAnswer: null,
+        error: err.message,
+      });
+    } finally {
+      setExecuting(false);
+    }
   };
 
-  const steps = [
-    { icon: Upload, title: 'Upload Image', detail: active.modality },
-    { icon: MessageSquare, title: 'Ask Question', detail: active.question || question },
-    { icon: GitBranch, title: 'Auto-Route', detail: 'Inspects image + query' },
-    { icon: Cpu, title: 'Select Model', detail: active.selectedAgent },
-    { icon: CheckCircle2, title: 'Result', detail: active.endpoint },
-  ];
+  const trace = latestRoutingTrace;
 
-  const coreModels = DEMO_MODEL_CATALOG.filter((m) => m.id !== 'change_detection');
-  const changeAgent = DEMO_MODEL_CATALOG.find((m) => m.id === 'change_detection');
+  const steps = [
+    {
+      icon: Upload,
+      title: '1. Image Input',
+      detail: primaryImage
+        ? secondaryImage
+          ? `${primaryImage.name} + ${secondaryImage.name}`
+          : primaryImage.name
+        : 'Upload an image in New Analysis',
+    },
+    {
+      icon: MessageSquare,
+      title: '2. Question',
+      detail: trace?.question || 'No question submitted yet',
+    },
+    {
+      icon: GitBranch,
+      title: '3. Intent Detection',
+      detail: trace?.detectedIntent || 'Awaiting backend routing',
+    },
+    {
+      icon: Cpu,
+      title: '4. Selected Model',
+      detail: trace?.selectedModel || 'None yet',
+    },
+    {
+      icon: CheckCircle2,
+      title: '5. Execution Result',
+      detail: trace?.status ? trace.status : 'Idle',
+    },
+  ];
 
   return (
     <div className="space-y-8">
@@ -96,14 +193,42 @@ export default function AgenticRouter() {
         <div>
           <h2 className="text-xl font-semibold text-[#1E1D1B]">Agentic Router</h2>
           <p className="mt-1 text-xs text-[#6E685F]">
-            Automatically routes 1 uploaded image (or Before/After pair) to the matching model.
+            Live <span className="font-mono">POST /api/v1/route</span> execution trace and backend model readiness.
           </p>
         </div>
-        <StatusBadge status="demo" label="Demo Routing Preview" />
+
+        <button
+          type="button"
+          onClick={loadLiveStatus}
+          disabled={checking}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-[#DCD3C4] bg-white px-3 py-1.5 text-xs font-medium text-[#4A463F] hover:border-[#2F5D50] disabled:opacity-50"
+        >
+          <RefreshCw className={`h-3.5 w-3.5 ${checking ? 'animate-spin' : ''}`} />
+          Refresh Backend Status
+        </button>
       </div>
 
-      {/* Visual Flow */}
+      {/* Supported Execution Statuses Legend */}
+      <div className="sat-card-soft flex flex-wrap items-center justify-between gap-3 px-4 py-3">
+        <span className="text-xs font-medium text-[#4A463F]">Execution Statuses</span>
+        <div className="flex flex-wrap gap-2">
+          {ALL_STATUSES.map((st) => (
+            <StatusBadge key={st} status={st} />
+          ))}
+        </div>
+      </div>
+
+      {/* Live Routing Pipeline */}
       <section className="sat-card p-5 space-y-5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h3 className="text-sm font-semibold text-[#1E1D1B]">Backend Routing Execution</h3>
+          {trace?.status ? (
+            <StatusBadge status={trace.status} />
+          ) : (
+            <span className="text-xs text-[#6E685F]">Awaiting question</span>
+          )}
+        </div>
+
         <div className="grid grid-cols-1 gap-3 md:grid-cols-5">
           {steps.map((s, idx) => {
             const Icon = s.icon;
@@ -124,85 +249,135 @@ export default function AgenticRouter() {
           })}
         </div>
 
-        {/* Simple Interactive Tester */}
-        <div className="grid grid-cols-1 gap-4 border-t border-[#EFEAE0] pt-4 lg:grid-cols-12">
-          <div className="space-y-3 lg:col-span-6">
-            <div className="flex flex-wrap gap-2">
-              {SCENARIOS.map((sc) => (
-                <button
-                  key={sc.id}
-                  type="button"
-                  onClick={() => {
-                    setScenario(sc);
-                    setQuestion(sc.question);
-                  }}
-                  className={`rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors ${
-                    scenario.id === sc.id
-                      ? 'border-[#2F5D50] bg-[#E3EFE9] text-[#1F4E3D]'
-                      : 'border-[#DCD3C4] bg-[#FAF8F4] text-[#4A463F] hover:bg-white'
-                  }`}
-                >
-                  {sc.label}
-                </button>
-              ))}
+        {/* Live 6-Field Trace Card */}
+        {trace ? (
+          <div className="grid grid-cols-1 gap-3 rounded-xl border border-[#E4DDD0] bg-[#FAF8F4] p-4 text-xs sm:grid-cols-2">
+            <div className="sm:col-span-2">
+              <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+                1. User Question
+              </span>
+              <p className="mt-0.5 font-medium text-[#1E1D1B]">{trace.question}</p>
             </div>
-            <input
-              type="text"
-              value={question}
-              onChange={(e) => setQuestion(e.target.value)}
-              aria-label="Test routing question"
-              className="w-full rounded-lg border border-[#DCD3C4] bg-[#FAF8F4] px-3 py-2 text-xs text-[#1E1D1B] focus:border-[#2F5D50] focus:bg-white focus:outline-none"
-            />
+            <div>
+              <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+                2. Detected Intent
+              </span>
+              <p className="mt-0.5 font-mono text-[#2F5D50]">{trace.detectedIntent}</p>
+            </div>
+            <div>
+              <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+                3. Selected Model
+              </span>
+              <p className="mt-0.5 font-semibold text-[#1E1D1B]">
+                {trace.selectedModel || 'None'}
+              </p>
+            </div>
+            <div className="sm:col-span-2">
+              <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+                4. Reason for Selection
+              </span>
+              <p className="mt-0.5 text-[#4A463F]">{trace.reason}</p>
+            </div>
+            <div>
+              <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+                5. Execution Status
+              </span>
+              <div className="mt-1">
+                <StatusBadge status={trace.status} />
+              </div>
+            </div>
+            <div className="sm:col-span-2">
+              <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+                6. Final Result
+              </span>
+              {trace.finalAnswer && (
+                <p className="mt-0.5 text-[#1E1D1B]">{trace.finalAnswer}</p>
+              )}
+              {trace.error && (
+                <p className="mt-1 text-[#8B2E2E]">{trace.error}</p>
+              )}
+            </div>
           </div>
+        ) : (
+          <div className="rounded-xl border border-dashed border-[#D8D0C1] bg-[#FAF8F4] p-4 text-xs text-[#6E685F]">
+            No question has been routed yet in this session.
+          </div>
+        )}
 
-          <div className="rounded-xl border border-[#E4DDD0] bg-[#FAF8F4] p-4 space-y-2 text-xs lg:col-span-6">
-            <div className="flex items-center justify-between">
-              <span className="font-semibold text-[#1E1D1B]">Selected: {routing.selectedAgent}</span>
-              <StatusBadge status={routing.availability} label={routing.endpoint} />
+        {/* Direct Live Query Form */}
+        <div className="border-t border-[#EFEAE0] pt-4">
+          {primaryImage ? (
+            <form onSubmit={handleRunLiveRoute} className="flex flex-col gap-2 sm:flex-row">
+              <input
+                type="text"
+                value={testQuestion}
+                onChange={(e) => setTestQuestion(e.target.value)}
+                placeholder="Ask a question on the loaded image to run POST /api/v1/route..."
+                className="flex-1 rounded-lg border border-[#DCD3C4] bg-[#FAF8F4] px-3 py-2 text-xs text-[#1E1D1B] focus:border-[#2F5D50] focus:bg-white focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={executing || !testQuestion.trim()}
+                className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-[#2F5D50] px-4 py-2 text-xs font-medium text-white hover:bg-[#244A3F] disabled:opacity-50"
+              >
+                <Send className="h-3.5 w-3.5" />
+                {executing ? 'Running...' : 'Run Route'}
+              </button>
+            </form>
+          ) : (
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#6E685F]">
+              <span>Upload a satellite image to run a live router query.</span>
+              <button
+                type="button"
+                onClick={() => navigate('/upload')}
+                className="rounded-lg bg-[#2F5D50] px-3 py-1.5 text-xs font-medium text-white hover:bg-[#244A3F]"
+              >
+                Upload Image
+              </button>
             </div>
-            <p className="text-[#6E685F]">{routing.reason}</p>
-          </div>
+          )}
         </div>
       </section>
 
-      {/* Core Models */}
+      {/* Live Backend Model Readiness */}
       <section className="space-y-3">
-        <h3 className="text-sm font-semibold text-[#1E1D1B]">Core Models</h3>
+        <h3 className="text-sm font-semibold text-[#1E1D1B]">Backend Model Status</h3>
+
+        {statusError && (
+          <div className="flex items-center gap-2 rounded-lg border border-[#EBC6C6] bg-[#F7E4E4] p-3 text-xs text-[#8B2E2E]">
+            <AlertCircle className="h-4 w-4 shrink-0" />
+            <span>{statusError}</span>
+          </div>
+        )}
+
         <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-          {coreModels.map((model) => (
-            <ModelCard
-              key={model.id}
-              name={model.name}
-              role={model.role}
-              status={model.demoStatus}
-              statusLabel={model.demoStatusLabel}
-              endpoint={model.endpoint}
-              purposes={model.purposes}
-              icon={MODEL_ICONS[model.id]}
-              highlighted={routing.selectedAgent.includes(model.name.split(' ')[0])}
-            />
-          ))}
+          {MODEL_DEFINITIONS.map((model) => {
+            const { status: badgeStatus, label: badgeLabel } = resolveModelStatus(
+              model.id,
+              liveModels,
+              Boolean(statusError)
+            );
+
+            return (
+              <ModelCard
+                key={model.id}
+                name={model.name}
+                role={model.role}
+                status={badgeStatus}
+                statusLabel={badgeLabel}
+                endpoint={model.endpoint}
+                purposes={model.purposes}
+                icon={MODEL_ICONS[model.id]}
+                highlighted={Boolean(
+                  trace?.selectedModel &&
+                    (trace.selectedModel.includes(model.name.split(' ')[0]) ||
+                      (model.id === 'change_detection' && trace.detectedIntent === 'change_detection'))
+                )}
+              />
+            );
+          })}
         </div>
       </section>
-
-      {/* Independent Change Detection Agent */}
-      {changeAgent && (
-        <section className="space-y-3">
-          <h3 className="text-sm font-semibold text-[#1E1D1B]">
-            Independent Agent — Change Detection
-          </h3>
-          <ModelCard
-            name={changeAgent.name}
-            role={changeAgent.role}
-            status={changeAgent.demoStatus}
-            statusLabel={changeAgent.demoStatusLabel}
-            endpoint={changeAgent.endpoint}
-            purposes={changeAgent.purposes}
-            icon={GitCompare}
-            highlighted={routing.selectedAgent === 'Change Detection Agent'}
-          />
-        </section>
-      )}
     </div>
   );
 }

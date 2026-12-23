@@ -1,5 +1,5 @@
 import React from 'react';
-import { Bot, User, AlertTriangle, Clock, Cpu, Box, BarChart3, GitCompare } from 'lucide-react';
+import { Bot, User, AlertTriangle, Clock, Box, GitBranch, GitCompare } from 'lucide-react';
 import StatusBadge from './StatusBadge';
 
 export default function ChatMessage({
@@ -23,16 +23,20 @@ export default function ChatMessage({
   }
 
   const {
-    content,
-    isDemo,
+    question,
+    detectedIntent,
+    selectedModel,
+    reason,
     status,
-    routing,
+    content,
     detections,
-    landCover,
-    changeDetectionDemo,
-    modelInfo,
+    extractedPrompt,
+    overlayPngBase64,
+    percentChanged,
+    numRegions,
+    changeConfidence,
     processingTime,
-    errors,
+    error,
   } = message;
 
   return (
@@ -41,36 +45,63 @@ export default function ChatMessage({
         <Bot className="h-4 w-4" />
       </div>
 
-      <div className="max-w-[90%] flex-1 space-y-3 rounded-2xl rounded-tl-sm border border-[#E4DDD0] bg-white p-4 text-sm sm:max-w-[82%]">
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EFEAE0] pb-2">
+      <div className="max-w-[92%] flex-1 space-y-3 rounded-2xl rounded-tl-sm border border-[#E4DDD0] bg-white p-4 text-sm sm:max-w-[85%]">
+        {/* Header: Model + Execution Status */}
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EFEAE0] pb-2.5">
           <div className="flex flex-wrap items-center gap-2">
-            {routing?.selectedAgent && (
-              <span className="text-xs font-semibold text-[#2F5D50]">
-                {routing.selectedAgent}
-              </span>
-            )}
-            {isDemo && <StatusBadge status="demo" label="Demo" />}
-            {status === 'partial' && <StatusBadge status="partial" label="Partial" />}
-            {(status === 'error' || status === 'unavailable') && (
-              <StatusBadge status="unavailable" label="Unavailable" />
-            )}
+            <GitBranch className="h-3.5 w-3.5 text-[#2F5D50]" />
+            <span className="text-xs font-semibold text-[#1E1D1B]">
+              {selectedModel || 'Agentic Router'}
+            </span>
+            <StatusBadge status={status || 'selected'} />
           </div>
 
-          <div className="flex items-center gap-3 text-[11px] text-[#6E685F]">
-            {routing?.endpoint && <span className="font-mono">{routing.endpoint}</span>}
-            {typeof processingTime === 'number' && (
-              <span className="inline-flex items-center gap-1 font-mono">
-                <Clock className="h-3 w-3" />
-                {processingTime.toFixed(2)}s
-              </span>
-            )}
-          </div>
+          {typeof processingTime === 'number' && (
+            <span className="inline-flex items-center gap-1 font-mono text-[11px] text-[#6E685F]">
+              <Clock className="h-3 w-3" />
+              {processingTime.toFixed(2)}s
+            </span>
+          )}
         </div>
 
+        {/* Structured Routing Metadata */}
+        <div className="grid grid-cols-1 gap-2 rounded-lg border border-[#EFEAE0] bg-[#FAF8F4] p-3 text-xs sm:grid-cols-2">
+          {question && (
+            <div className="sm:col-span-2">
+              <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+                Question
+              </span>
+              <p className="text-[#1E1D1B]">{question}</p>
+            </div>
+          )}
+          <div>
+            <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+              Detected Intent
+            </span>
+            <p className="font-mono text-[#2F5D50]">{detectedIntent || 'pending'}</p>
+          </div>
+          <div>
+            <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+              Selected Model
+            </span>
+            <p className="font-medium text-[#1E1D1B]">{selectedModel || 'None'}</p>
+          </div>
+          {reason && (
+            <div className="sm:col-span-2">
+              <span className="text-[10px] font-medium uppercase tracking-wider text-[#8E867B]">
+                Selection Reason
+              </span>
+              <p className="text-[#4A463F]">{reason}</p>
+            </div>
+          )}
+        </div>
+
+        {/* Final Result */}
         {content && (
           <p className="leading-relaxed text-[#1E1D1B] whitespace-pre-wrap">{content}</p>
         )}
 
+        {/* Detected Objects */}
         {Array.isArray(detections) && (
           <div className="rounded-lg border border-[#E4DDD0] bg-[#FAF8F4] p-3">
             <div className="mb-2 flex items-center justify-between text-xs font-medium text-[#4A463F]">
@@ -78,13 +109,15 @@ export default function ChatMessage({
                 <Box className="h-3.5 w-3.5 text-[#2F5D50]" />
                 Detected Objects ({detections.length})
               </span>
-              {detections.some((d) => d.isDemoBox) && (
-                <span className="text-[11px] text-[#8C5E3C]">Demo Boxes</span>
+              {extractedPrompt && (
+                <span className="font-mono text-[11px] text-[#6E685F]">
+                  prompt: {extractedPrompt}
+                </span>
               )}
             </div>
 
             {detections.length === 0 ? (
-              <p className="text-xs text-[#6E685F]">No objects matched above threshold.</p>
+              <p className="text-xs text-[#6E685F]">No objects matched above confidence threshold.</p>
             ) : (
               <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
                 {detections.map((det, idx) => {
@@ -102,7 +135,7 @@ export default function ChatMessage({
                     >
                       <span className="truncate font-medium">{det.label}</span>
                       <span className="ml-2 shrink-0 font-mono text-[11px] text-[#2F5D50]">
-                        {det.isDemoBox ? 'DEMO' : `${(det.confidence * 100).toFixed(1)}%`}
+                        {`${(det.confidence * 100).toFixed(1)}%`}
                       </span>
                     </button>
                   );
@@ -112,67 +145,59 @@ export default function ChatMessage({
           </div>
         )}
 
-        {landCover && (
-          <div className="rounded-lg border border-[#E4DDD0] bg-[#FAF8F4] p-3 space-y-2">
+        {/* Change Detection Metrics & Overlay */}
+        {(overlayPngBase64 || typeof percentChanged === 'number') && (
+          <div className="rounded-lg border border-[#E4DDD0] bg-[#FAF8F4] p-3 space-y-2.5">
             <div className="flex items-center justify-between text-xs font-medium text-[#4A463F]">
               <span className="inline-flex items-center gap-1.5">
-                <BarChart3 className="h-3.5 w-3.5 text-[#284B63]" />
-                Land-Cover Statistics
+                <GitCompare className="h-3.5 w-3.5 text-[#8C5E3C]" />
+                Change Detection Output
               </span>
-              <span className="font-mono text-[11px] text-[#6E685F]">{landCover.source_type}</span>
+              {typeof changeConfidence === 'number' && (
+                <span className="font-mono text-[11px] text-[#2F5D50]">
+                  conf: {(changeConfidence * 100).toFixed(1)}%
+                </span>
+              )}
             </div>
 
-            {landCover.class_percentages ? (
-              <div className="space-y-1.5">
-                {Object.entries(landCover.class_percentages).map(([cls, pct]) => (
-                  <div key={cls} className="space-y-1">
-                    <div className="flex justify-between text-xs">
-                      <span className="text-[#4A463F]">{cls}</span>
-                      <span className="font-mono text-[#2F5D50]">{pct}%</span>
-                    </div>
-                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-[#E4DDD0]">
-                      <div
-                        className="h-full rounded-full bg-[#2F5D50]"
-                        style={{ width: `${Math.min(100, pct)}%` }}
-                      />
-                    </div>
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <p className="text-xs text-[#6E685F]">{landCover.scene_description}</p>
+            <div className="grid grid-cols-2 gap-2 text-xs">
+              {typeof percentChanged === 'number' && (
+                <div className="rounded-md border border-[#E4DDD0] bg-white px-2.5 py-1.5">
+                  <span className="block text-[10px] uppercase tracking-wider text-[#8E867B]">
+                    Changed Area
+                  </span>
+                  <span className="font-mono font-medium text-[#1E1D1B]">
+                    {percentChanged}%
+                  </span>
+                </div>
+              )}
+              {typeof numRegions === 'number' && (
+                <div className="rounded-md border border-[#E4DDD0] bg-white px-2.5 py-1.5">
+                  <span className="block text-[10px] uppercase tracking-wider text-[#8E867B]">
+                    Regions
+                  </span>
+                  <span className="font-mono font-medium text-[#1E1D1B]">
+                    {numRegions}
+                  </span>
+                </div>
+              )}
+            </div>
+
+            {overlayPngBase64 && (
+              <img
+                src={`data:image/png;base64,${overlayPngBase64}`}
+                alt="Detected changes overlay"
+                className="w-full rounded-lg border border-[#E4DDD0] bg-white"
+              />
             )}
           </div>
         )}
 
-        {changeDetectionDemo && (
-          <div className="rounded-lg border border-[#E7D4B1] bg-[#FAF4E8] p-3 space-y-2">
-            <div className="flex items-center justify-between text-xs font-medium text-[#7C5318]">
-              <span className="inline-flex items-center gap-1.5">
-                <GitCompare className="h-3.5 w-3.5" />
-                Change Detection (Demo)
-              </span>
-              <span className="text-[11px]">Backend Pending</span>
-            </div>
-            <p className="text-xs text-[#4A463F]">{changeDetectionDemo.changeSummary}</p>
-          </div>
-        )}
-
-        {Array.isArray(errors) && errors.length > 0 && (
-          <div className="rounded-lg border border-[#EBC6C6] bg-[#F7E4E4] p-3 space-y-1">
-            {errors.map((err, i) => (
-              <div key={i} className="flex items-start gap-2 text-xs text-[#8B2E2E]">
-                <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-                <span>{err}</span>
-              </div>
-            ))}
-          </div>
-        )}
-
-        {modelInfo && (
-          <div className="flex items-center gap-1.5 text-[11px] text-[#8E867B]">
-            <Cpu className="h-3 w-3" />
-            <span>{modelInfo}</span>
+        {/* Unavailable / Error Details */}
+        {error && (
+          <div className="flex items-start gap-2 rounded-lg border border-[#EBC6C6] bg-[#F7E4E4] p-3 text-xs text-[#8B2E2E]">
+            <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+            <span>{error}</span>
           </div>
         )}
       </div>

@@ -73,10 +73,10 @@ export default function ImageUpload() {
         <div>
           <h2 className="text-xl font-semibold text-[#1E1D1B]">Upload Satellite Image</h2>
           <p className="mt-1 text-xs text-[#6E685F]">
-            Upload 1 image — the Agentic Router automatically selects the appropriate model.
+            Upload 1 image — the backend Agentic Router automatically selects the appropriate model.
           </p>
         </div>
-        <StatusBadge status="demo" label="Max 25 MB" />
+        <StatusBadge status="available" label="Max 25 MB" />
       </div>
 
       {/* Mode Selector */}
@@ -89,16 +89,14 @@ export default function ImageUpload() {
               key={m.id}
               type="button"
               onClick={() => handleModeSwitch(m.id)}
-              className={`flex items-center gap-3 rounded-xl border p-4 text-left transition-colors ${
-                active
-                  ? 'border-[#2F5D50] bg-white shadow-xs'
-                  : 'border-[#E4DDD0] bg-[#EFEAE0]/60 hover:bg-white'
-              }`}
+              className={`flex items-center gap-3 rounded-xl border p-4 text-left transition-colors ${active
+                ? 'border-[#2F5D50] bg-white shadow-xs'
+                : 'border-[#E4DDD0] bg-[#EFEAE0]/60 hover:bg-white'
+                }`}
             >
               <div
-                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${
-                  active ? 'bg-[#E3EFE9] text-[#2F5D50]' : 'bg-[#E4DDD0] text-[#6E685F]'
-                }`}
+                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${active ? 'bg-[#E3EFE9] text-[#2F5D50]' : 'bg-[#E4DDD0] text-[#6E685F]'
+                  }`}
               >
                 <Icon className="h-4 w-4" />
               </div>

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   Plus,
@@ -15,9 +15,10 @@ import {
 import ModelCard from '../components/ModelCard';
 import { useAnalysis } from '../context/AnalysisContext';
 import {
-  DEMO_MODEL_CATALOG,
+  MODEL_DEFINITIONS,
   SUPPORTED_FORMATS,
   fetchModelsStatus,
+  resolveModelStatus,
 } from '../services/modelService';
 
 const MODEL_ICONS = {
@@ -40,7 +41,7 @@ export default function Dashboard() {
     navigate(`/upload?mode=${mode}`);
   };
 
-  const handleCheckBackendStatus = async () => {
+  const handleCheckBackendStatus = useCallback(async () => {
     setCheckingLive(true);
     setLiveError('');
     try {
@@ -48,11 +49,15 @@ export default function Dashboard() {
       setLiveModels(res.models || null);
     } catch (err) {
       setLiveModels(null);
-      setLiveError(err.message || 'Unable to reach backend.');
+      setLiveError(err.message || 'Unable to reach FastAPI backend.');
     } finally {
       setCheckingLive(false);
     }
-  };
+  }, [apiConfig.baseUrl]);
+
+  useEffect(() => {
+    handleCheckBackendStatus();
+  }, [handleCheckBackendStatus]);
 
   return (
     <div className="space-y-8">
@@ -63,7 +68,7 @@ export default function Dashboard() {
             Welcome{userSession.name ? `, ${userSession.name}` : ' to SatQuery AI'}
           </h2>
           <p className="mt-1 text-sm text-[#6E685F]">
-            Upload a satellite image and ask questions — the router selects the right model automatically.
+            Upload a satellite image and ask questions — the backend Agentic Router selects the right model.
           </p>
         </div>
 
@@ -93,7 +98,7 @@ export default function Dashboard() {
                 New Satellite Analysis
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-[#6E685F]">
-                Upload 1 Sentinel-1 SAR, Sentinel-2 Optical, or GeoTIFF image. The router automatically picks Qwen3-VL, Grounding DINO, or Land-Cover analysis.
+                Upload 1 Sentinel-1 SAR, Sentinel-2 Optical, or GeoTIFF image. Questions route via FastAPI to Grounding DINO or Qwen3-VL.
               </p>
             </div>
           </div>
@@ -116,7 +121,7 @@ export default function Dashboard() {
                 Change Detection
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-[#6E685F]">
-                Upload a Before and After image pair of the same area to compare temporal changes.
+                Upload a Before and After image pair of the same area to compare temporal captures.
               </p>
             </div>
           </div>
@@ -126,13 +131,13 @@ export default function Dashboard() {
         </button>
       </section>
 
-      {/* Model Availability */}
+      {/* Model Availability (Live Backend Status) */}
       <section className="space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h3 className="text-sm font-semibold text-[#1E1D1B]">Model Status</h3>
             <p className="text-xs text-[#6E685F]">
-              {liveModels ? 'Live status from FastAPI' : 'Demo status until backend is connected'}
+              {liveModels ? 'Live status from GET /api/v1/models/status' : 'Querying FastAPI backend'}
             </p>
           </div>
           <button
@@ -153,30 +158,13 @@ export default function Dashboard() {
           </div>
         )}
 
-        <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
-          {DEMO_MODEL_CATALOG.map((model) => {
-            const liveEntry =
-              model.id === 'qwen_vl'
-                ? liveModels?.qwen_vl
-                : model.id === 'grounding_dino'
-                ? liveModels?.grounding_dino
-                : null;
-
-            const status = liveEntry
-              ? liveEntry.initialization_error
-                ? 'error'
-                : liveEntry.loaded
-                ? 'ready'
-                : 'available_on_demand'
-              : model.demoStatus;
-
-            const statusLabel = liveEntry
-              ? liveEntry.initialization_error
-                ? 'Error'
-                : liveEntry.loaded
-                ? 'Ready'
-                : 'On-Demand'
-              : model.demoStatusLabel;
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+          {MODEL_DEFINITIONS.map((model) => {
+            const { status, label: statusLabel } = resolveModelStatus(
+              model.id,
+              liveModels,
+              Boolean(liveError)
+            );
 
             return (
               <ModelCard

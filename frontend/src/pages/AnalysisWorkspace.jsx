@@ -23,16 +23,18 @@ import {
   loadBrowserImageDimensions,
   validateSatelliteFile,
 } from '../utils/fileValidation';
-import { inferImageType, runDemoAnalysis, runLiveAnalysis } from '../services/analysisService';
+import { inferImageType, runAgenticRoute } from '../services/analysisService';
 
 const STANDARD_SUGGESTIONS = [
-  'Describe this satellite image.',
-  'Identify buildings.',
-  'Are there any water bodies?',
-  'Identify roads and vegetation.',
-  'Detect ships in this SAR image.',
-  'Describe the land-cover characteristics.',
-  'What are the major features in this image?',
+  'Detect all buildings',
+  'Find ships',
+  'Highlight roads',
+  'Locate the airport',
+  'Draw boxes around vehicles',
+  'Summarize this image',
+  'Explain the buildings',
+  'Why are these roads narrow?',
+  'Describe the settlement layout',
 ];
 
 const CHANGE_SUGGESTIONS = [
@@ -40,8 +42,6 @@ const CHANGE_SUGGESTIONS = [
   'Identify newly constructed buildings.',
   'Detect changes in vegetation.',
   'Identify changes in water bodies.',
-  'Has urban development increased?',
-  'Highlight areas that have changed.',
 ];
 
 export default function AnalysisWorkspace() {
@@ -69,12 +69,26 @@ export default function AnalysisWorkspace() {
   const [loading, setLoading] = useState(false);
   const [replaceError, setReplaceError] = useState('');
   const [showBoxes, setShowBoxes] = useState(true);
-  const [showDemoChangeMask, setShowDemoChangeMask] = useState(false);
+  const [showChangeOverlay, setShowChangeOverlay] = useState(true);
 
   const hasRequiredImages =
     uploadMode === 'single'
       ? Boolean(primaryImage)
       : Boolean(primaryImage && secondaryImage);
+
+  const latestChangePayload = useMemo(() => {
+    for (let i = messages.length - 1; i >= 0; i -= 1) {
+      const m = messages[i];
+      if (m.role === 'assistant' && m.overlayPngBase64) {
+        return {
+          overlayPngBase64: m.overlayPngBase64,
+          percentChanged: m.percentChanged,
+          numRegions: m.numRegions,
+        };
+      }
+    }
+    return null;
+  }, [messages]);
 
   const latestDetectionPayload = useMemo(() => {
     for (let i = messages.length - 1; i >= 0; i -= 1) {
@@ -82,21 +96,13 @@ export default function AnalysisWorkspace() {
       if (m.role === 'assistant' && Array.isArray(m.detections) && m.detections.length > 0) {
         return {
           detections: m.detections,
-          imageDimensions: m.imageDimensions || primaryImage?.dimensions || { width: 256, height: 256 },
+          imageDimensions:
+            m.imageDimensions || primaryImage?.dimensions || { width: 256, height: 256 },
         };
       }
     }
     return null;
   }, [messages, primaryImage]);
-
-  const latestChangePayload = useMemo(() => {
-    for (let i = messages.length - 1; i >= 0; i -= 1) {
-      if (messages[i].role === 'assistant' && messages[i].changeDetectionDemo) {
-        return messages[i].changeDetectionDemo;
-      }
-    }
-    return null;
-  }, [messages]);
 
   const handleReplaceFile = async (e, target = 'primary') => {
     const file = e.target.files?.[0];
@@ -144,27 +150,39 @@ export default function AnalysisWorkspace() {
     setMessages((prev) => [...prev, userMsg]);
     setLoading(true);
 
+    // Reflect live backend execution lifecycle: Selected -> Running
+    setLatestRoutingTrace({
+      question: q,
+      detectedIntent: 'routing',
+      selectedModel: 'Agentic Router (POST /api/v1/route)',
+      reason: 'Evaluating question intent on backend...',
+      status: 'running',
+      finalAnswer: null,
+    });
+
     try {
-      const result = apiConfig.demoMode
-        ? await runDemoAnalysis({
-            question: q,
-            uploadMode,
-            primaryImage,
-            secondaryImage,
-          })
-        : await runLiveAnalysis({
-            question: q,
-            uploadMode,
-            primaryImage,
-            baseUrl: apiConfig.baseUrl,
-            confidenceThreshold: apiConfig.confidenceThreshold,
-          });
+      const result = await runAgenticRoute({
+        question: q,
+        primaryImage,
+        secondaryImage: uploadMode === 'change_detection' ? secondaryImage : null,
+        baseUrl: apiConfig.baseUrl,
+        confidenceThreshold: apiConfig.confidenceThreshold,
+      });
 
       setLatestRoutingTrace({
-        ...result.routing,
-        question: q,
+        question: result.question,
+        detectedIntent: result.detectedIntent,
+        selectedModel: result.selectedModel,
+        reason: result.reason,
         status: result.status,
-        stage: 'Completed',
+        extractedPrompt: result.extractedPrompt,
+        overlayPngBase64: result.overlayPngBase64,
+        percentChanged: result.percentChanged,
+        numRegions: result.numRegions,
+        changeConfidence: result.changeConfidence,
+        finalAnswer: result.answer,
+        processingTime: result.processingTime,
+        error: result.error,
       });
 
       setMessages((prev) => [
@@ -172,38 +190,46 @@ export default function AnalysisWorkspace() {
         {
           id: `a-${Date.now()}`,
           role: 'assistant',
-          content: result.error || result.answer,
-          isDemo: result.isDemo,
+          question: result.question,
+          detectedIntent: result.detectedIntent,
+          selectedModel: result.selectedModel,
+          reason: result.reason,
           status: result.status,
-          routing: result.routing,
-          detections: result.detections || null,
-          imageDimensions: result.imageDimensions || null,
-          landCover: result.landCover || null,
-          changeDetectionDemo: result.changeDetectionDemo || null,
-          modelInfo: result.modelInfo,
+          content: result.answer,
+          detections: result.detections,
+          imageDimensions: result.imageDimensions,
+          extractedPrompt: result.extractedPrompt,
+          overlayPngBase64: result.overlayPngBase64,
+          percentChanged: result.percentChanged,
+          numRegions: result.numRegions,
+          changeConfidence: result.changeConfidence,
           processingTime: result.processingTime,
-          errors: result.errors || (result.error ? [result.error] : null),
+          error: result.error,
         },
       ]);
     } catch (err) {
+      const errMsg = err.message || 'Backend unreachable.';
       setLatestRoutingTrace({
-        selectedAgent: 'Request Failed',
-        endpoint: apiConfig.baseUrl,
-        modality: inferImageType(primaryImage),
-        reason: err.message,
-        status: 'error',
-        stage: 'Failed',
+        question: q,
+        detectedIntent: 'unknown',
+        selectedModel: null,
+        reason: 'Request failed before backend routing completed.',
+        status: 'failed',
+        finalAnswer: null,
+        error: errMsg,
       });
       setMessages((prev) => [
         ...prev,
         {
           id: `err-${Date.now()}`,
           role: 'assistant',
-          content: 'Unable to complete request.',
-          isDemo: false,
-          status: 'error',
-          errors: [err.message || 'Backend unreachable.'],
-          modelInfo: apiConfig.baseUrl,
+          question: q,
+          detectedIntent: 'unknown',
+          selectedModel: null,
+          reason: 'Could not reach FastAPI backend.',
+          status: 'failed',
+          content: null,
+          error: errMsg,
         },
       ]);
     } finally {
@@ -248,30 +274,51 @@ export default function AnalysisWorkspace() {
                 <GitCompare className="h-4 w-4 text-[#8C5E3C]" />
                 <h3 className="text-sm font-semibold text-[#1E1D1B]">Before & After</h3>
               </div>
-              <StatusBadge status="pending_integration" label="Demo UI" />
+              <StatusBadge
+                status={latestChangePayload ? 'completed' : 'selected'}
+                label={latestChangePayload ? 'Overlay Ready' : 'Bi-Temporal Pair'}
+              />
             </div>
 
             <ComparisonSlider
               beforeImage={primaryImage}
               afterImage={secondaryImage}
-              showDemoOverlay={showDemoChangeMask}
+              overlayPngBase64={latestChangePayload?.overlayPngBase64 || null}
+              showChangeOverlay={showChangeOverlay}
             />
 
-            <button
-              type="button"
-              onClick={() => setShowDemoChangeMask((s) => !s)}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[#DCD3C4] bg-[#FAF8F4] px-2.5 py-1.5 text-xs text-[#4A463F] hover:border-[#8C5E3C]"
-            >
-              <SlidersHorizontal className="h-3.5 w-3.5" />
-              {showDemoChangeMask ? 'Hide Demo Overlay' : 'Preview Mask Layout'}
-            </button>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={() => handleSendQuestion('What changes occurred between these two images?')}
+                disabled={loading}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#2F5D50] px-3 py-1.5 text-xs font-medium text-white hover:bg-[#244A3F] disabled:opacity-50"
+              >
+                <GitCompare className="h-3.5 w-3.5" />
+                {loading ? 'Running...' : 'Detect Changes'}
+              </button>
+
+              {latestChangePayload && (
+                <button
+                  type="button"
+                  onClick={() => setShowChangeOverlay((s) => !s)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#DCD3C4] bg-[#FAF8F4] px-2.5 py-1.5 text-xs text-[#4A463F] hover:border-[#8C5E3C]"
+                >
+                  <SlidersHorizontal className="h-3.5 w-3.5" />
+                  {showChangeOverlay ? 'Show Before/After Slider' : 'Show Change Overlay'}
+                </button>
+              )}
+            </div>
 
             <div className="grid grid-cols-2 gap-2 text-xs">
               {[
                 { label: 'Before', img: primaryImage, ref: replacePrimaryRef },
                 { label: 'After', img: secondaryImage, ref: replaceSecondaryRef },
               ].map((item) => (
-                <div key={item.label} className="rounded-lg border border-[#E4DDD0] bg-[#FAF8F4] p-2.5 space-y-1">
+                <div
+                  key={item.label}
+                  className="rounded-lg border border-[#E4DDD0] bg-[#FAF8F4] p-2.5 space-y-1"
+                >
                   <div className="flex items-center justify-between">
                     <span className="font-semibold text-[#2F5D50]">{item.label}</span>
                     <button
@@ -286,12 +333,6 @@ export default function AnalysisWorkspace() {
                 </div>
               ))}
             </div>
-
-            {latestChangePayload && (
-              <p className="rounded-lg bg-[#FAF4E8] border border-[#E7D4B1] p-2.5 text-xs text-[#7C5318]">
-                {latestChangePayload.changeSummary}
-              </p>
-            )}
           </div>
         ) : (
           <div className="sat-card p-4 space-y-4">
@@ -345,13 +386,14 @@ export default function AnalysisWorkspace() {
                   {primaryImage.ext?.replace('.', '').toUpperCase()} · {formatFileSize(primaryImage.size)}
                 </span>
               </div>
-              {primaryImage.dimensions && (
+              {(primaryImage.dimensions || latestDetectionPayload?.imageDimensions) && (
                 <div className="col-span-2">
                   <span className="block text-[10px] uppercase tracking-wider text-[#8E867B]">
                     Dimensions
                   </span>
                   <span className="block font-mono text-[#1E1D1B]">
-                    {primaryImage.dimensions.width} × {primaryImage.dimensions.height} px
+                    {(primaryImage.dimensions || latestDetectionPayload.imageDimensions).width} ×{' '}
+                    {(primaryImage.dimensions || latestDetectionPayload.imageDimensions).height} px
                   </span>
                 </div>
               )}
@@ -409,17 +451,18 @@ export default function AnalysisWorkspace() {
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EFEAE0] px-5 py-3.5">
           <div className="flex items-center gap-2">
             <Sparkles className="h-4 w-4 text-[#2F5D50]" />
-            <h2 className="text-sm font-semibold text-[#1E1D1B]">
-              {uploadMode === 'change_detection' ? 'Change Detection Chat' : 'SatQuery Chat'}
-            </h2>
+            <h2 className="text-sm font-semibold text-[#1E1D1B]">SatQuery Agentic Workspace</h2>
           </div>
-          <span className="text-[11px] text-[#6E685F]">
-            {latestRoutingTrace
-              ? `Auto-routed: ${latestRoutingTrace.selectedAgent}`
-              : apiConfig.demoMode
-              ? 'Demo Mode'
-              : 'Live FastAPI'}
-          </span>
+          <div className="flex items-center gap-2">
+            {latestRoutingTrace?.selectedModel && (
+              <span className="text-[11px] font-medium text-[#4A463F]">
+                {latestRoutingTrace.selectedModel}
+              </span>
+            )}
+            {latestRoutingTrace?.status && (
+              <StatusBadge status={latestRoutingTrace.status} />
+            )}
+          </div>
         </div>
 
         <div className="flex-1 space-y-4 overflow-y-auto bg-[#FAF8F4] p-4 sm:p-5">
@@ -427,12 +470,12 @@ export default function AnalysisWorkspace() {
             <div className="space-y-4 py-3">
               <div className="rounded-xl border border-[#E4DDD0] bg-white p-4">
                 <p className="text-sm font-medium text-[#1E1D1B]">
-                  Ask a question about your imagery
+                  Ask a question about your satellite image
                 </p>
                 <p className="mt-1 text-xs text-[#6E685F]">
-                  {uploadMode === 'change_detection'
-                    ? 'Your question will route to the Change Detection Agent.'
-                    : 'The Agentic Router automatically chooses Qwen3-VL, Grounding DINO, or Land-Cover analysis.'}
+                  Requests route through <span className="font-mono">POST /api/v1/route</span> to
+                  Grounding DINO (object detection), Qwen3-VL (summarization & reasoning), or
+                  Siamese ResNet-18 (Before & After change detection).
                 </p>
               </div>
 
@@ -451,21 +494,29 @@ export default function AnalysisWorkspace() {
               </div>
             </div>
           ) : (
-            messages.map((msg) => (
-              <ChatMessage
-                key={msg.id}
-                message={msg}
-                selectedDetectionIndex={selectedDetectionIndex}
-                onSelectDetection={setSelectedDetectionIndex}
-              />
-            ))
+            <>
+              {messages.map((msg) => (
+                <ChatMessage
+                  key={msg.id}
+                  message={msg}
+                  selectedDetectionIndex={selectedDetectionIndex}
+                  onSelectDetection={setSelectedDetectionIndex}
+                />
+              ))}
+              {loading && (
+                <div className="flex items-center gap-2 rounded-xl border border-[#E4DDD0] bg-white px-4 py-3 text-xs text-[#4A463F]">
+                  <StatusBadge status="running" />
+                  <span>Routing question through FastAPI Agentic Router...</span>
+                </div>
+              )}
+            </>
           )}
         </div>
 
         <div className="border-t border-[#EFEAE0] bg-white p-3 sm:p-4 space-y-2">
           {messages.length > 0 && (
             <div className="flex gap-1.5 overflow-x-auto pb-1">
-              {suggestions.slice(0, 4).map((q) => (
+              {suggestions.slice(0, 5).map((q) => (
                 <button
                   key={q}
                   type="button"
@@ -484,11 +535,7 @@ export default function AnalysisWorkspace() {
             onChange={setInputQuestion}
             onSubmit={() => handleSendQuestion()}
             loading={loading}
-            placeholder={
-              uploadMode === 'change_detection'
-                ? 'Ask about changes between Before and After...'
-                : 'Ask about this satellite image...'
-            }
+            placeholder="Ask to detect objects or summarize/explain the image..."
           />
         </div>
       </section>

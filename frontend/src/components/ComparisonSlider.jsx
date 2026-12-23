@@ -2,7 +2,12 @@ import React, { useState } from 'react';
 import { MoveHorizontal, Layers } from 'lucide-react';
 import ImagePreview from './ImagePreview';
 
-export default function ComparisonSlider({ beforeImage, afterImage, showDemoOverlay = false }) {
+export default function ComparisonSlider({
+  beforeImage,
+  afterImage,
+  overlayPngBase64 = null,
+  showChangeOverlay = false,
+}) {
   const [sliderPos, setSliderPos] = useState(50);
 
   if (!beforeImage || !afterImage) {
@@ -12,6 +17,23 @@ export default function ComparisonSlider({ beforeImage, afterImage, showDemoOver
         <p className="mt-2 text-xs font-medium text-[#4A463F]">
           Upload Before & After images to compare
         </p>
+      </div>
+    );
+  }
+
+  if (showChangeOverlay && overlayPngBase64) {
+    return (
+      <div className="space-y-2">
+        <div className="relative aspect-square w-full max-w-xl mx-auto overflow-hidden rounded-xl border border-[#E4DDD0] bg-[#FAF8F4]">
+          <img
+            src={`data:image/png;base64,${overlayPngBase64}`}
+            alt="Detected changes highlighted in red"
+            className="block h-full w-full object-contain"
+          />
+          <span className="absolute top-2.5 left-2.5 rounded bg-white/90 px-2 py-0.5 text-[11px] font-medium text-[#8B2E2E] border border-[#EBC6C6]">
+            Detected Changes (Red)
+          </span>
+        </div>
       </div>
     );
   }
@@ -52,16 +74,6 @@ export default function ComparisonSlider({ beforeImage, afterImage, showDemoOver
             className="block h-full w-full object-contain"
           />
         </div>
-
-        {showDemoOverlay && (
-          <div className="pointer-events-none absolute inset-0">
-            <div className="absolute left-[22%] top-[24%] h-[28%] w-[26%] rounded border-2 border-dashed border-[#B7791F] bg-[#B7791F]/15">
-              <span className="absolute -top-5 left-0 rounded bg-[#B7791F] px-1.5 py-0.5 text-[10px] font-semibold text-white whitespace-nowrap">
-                Demo Layout
-              </span>
-            </div>
-          </div>
-        )}
 
         <div
           className="pointer-events-none absolute inset-y-0 w-0.5 bg-[#1E1D1B]"

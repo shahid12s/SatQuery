@@ -15,7 +15,7 @@ const PAGE_TITLES = {
 export default function Navbar({ onMenuClick }) {
   const { pathname } = useLocation();
   const navigate = useNavigate();
-  const { primaryImage, secondaryImage, clearSession, apiConfig, setApiConfig } = useAnalysis();
+  const { primaryImage, secondaryImage, clearSession, latestRoutingTrace } = useAnalysis();
 
   const title = PAGE_TITLES[pathname] || 'SatQuery AI';
   const hasSessionImages = Boolean(primaryImage || secondaryImage);
@@ -40,19 +40,9 @@ export default function Navbar({ onMenuClick }) {
       </div>
 
       <div className="flex items-center gap-2.5">
-        <button
-          type="button"
-          onClick={() =>
-            setApiConfig((prev) => ({ ...prev, demoMode: !prev.demoMode }))
-          }
-          title="Toggle Demo Mode / Live FastAPI Backend"
-          className="cursor-pointer"
-        >
-          <StatusBadge
-            status={apiConfig.demoMode ? 'demo' : 'ready'}
-            label={apiConfig.demoMode ? 'Demo Mode' : 'Live Backend'}
-          />
-        </button>
+        {latestRoutingTrace?.status && (
+          <StatusBadge status={latestRoutingTrace.status} />
+        )}
 
         {hasSessionImages && (
           <button

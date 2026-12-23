@@ -1,5 +1,5 @@
 import React, { createContext, useCallback, useContext, useState } from 'react';
-import { DEFAULT_API_BASE_URL, DEFAULT_DEMO_MODE } from '../services/api';
+import { DEFAULT_API_BASE_URL } from '../services/api';
 
 const AnalysisContext = createContext(null);
 
@@ -12,7 +12,6 @@ export function AnalysisProvider({ children }) {
 
   const [apiConfig, setApiConfig] = useState({
     baseUrl: DEFAULT_API_BASE_URL,
-    demoMode: DEFAULT_DEMO_MODE,
     confidenceThreshold: 0.25,
   });
 

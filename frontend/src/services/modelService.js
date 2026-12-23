@@ -1,54 +1,52 @@
 import { apiRequest } from './api';
 
-export const DEMO_MODEL_CATALOG = [
-  {
-    id: 'qwen_vl',
-    name: 'Qwen3-VL-4B-Instruct',
-    role: 'Visual Question Answering',
-    endpoint: 'POST /api/v1/analyze',
-    demoStatus: 'unverified_local',
-    demoStatusLabel: 'Demo / Weights Pending',
-    purposes: ['Scene descriptions', 'Terrain & land-cover Q&A'],
-  },
+export const MODEL_DEFINITIONS = [
   {
     id: 'grounding_dino',
     name: 'Grounding DINO Tiny',
-    role: 'Object Detection',
-    endpoint: 'POST /api/v1/detect',
-    demoStatus: 'verified_zeroshot',
-    demoStatusLabel: 'Verified Zero-Shot',
-    purposes: ['Buildings, ships, roads & water', 'Pixel bounding boxes'],
+    role: 'Object Detection & Localization',
+    endpoint: 'POST /api/v1/route → /api/v1/detect',
+    purposes: ['Buildings, ships, roads, vehicles & airports', 'Pixel bounding boxes'],
+  },
+  {
+    id: 'qwen_vl',
+    name: 'Qwen3-VL',
+    role: 'Summarization & Visual Reasoning',
+    endpoint: 'POST /api/v1/route → /api/v1/analyze',
+    purposes: ['Image summarization & descriptions', 'Scene layout & reasoning'],
   },
   {
     id: 'land_cover',
-    name: 'Land-Cover Raster',
+    name: 'DFC / SEN12MS Land-Cover',
     role: 'GeoTIFF Mask Statistics',
     endpoint: 'POST /api/v1/land-cover',
-    demoStatus: 'verified_raster',
-    demoStatusLabel: 'GeoTIFF Masks Only',
-    purposes: ['DFC / SEN12MS percentages', 'Forest, urban, water & croplands'],
+    purposes: ['Verified DFC class percentages', 'GeoTIFF classification rasters'],
   },
   {
     id: 'sar_optical',
-    name: 'SAR-Optical Processing',
-    role: 'Sentinel-1 & Sentinel-2',
-    endpoint: 'Single-image GeoTIFF active',
-    demoStatus: 'pending_integration',
-    demoStatusLabel: 'Paired Fusion Pending',
-    purposes: ['SAR & Optical preprocessing', 'Future paired modality fusion'],
+    name: 'SAR-Optical GeoTIFF',
+    role: 'Sentinel-1 & Sentinel-2 Preprocessing',
+    endpoint: 'POST /api/v1/sar-optical/detect',
+    purposes: ['2%–98% contrast stretching', 'SAR & multispectral GeoTIFF grounding'],
   },
   {
     id: 'change_detection',
-    name: 'Change Detection Agent',
-    role: 'Before / After Comparison',
-    endpoint: 'Future Temporal Endpoint',
-    demoStatus: 'pending_integration',
-    demoStatusLabel: 'Future Integration',
-    purposes: ['Compare two time-separated images', 'Construction, vegetation & water changes'],
+    name: 'Siamese ResNet-18',
+    role: 'Bi-Temporal Change Detection',
+    endpoint: 'POST /api/v1/route → /api/v1/change-detection',
+    purposes: ['Before & After optical comparison', 'Red overlay mask & changed-area stats'],
   },
 ];
 
-export const SUPPORTED_FORMATS = ['Sentinel-1 SAR', 'Sentinel-2 Optical', 'GeoTIFF', 'TIFF', 'PNG', 'JPG', 'WEBP'];
+export const SUPPORTED_FORMATS = [
+  'Sentinel-1 SAR',
+  'Sentinel-2 Optical',
+  'GeoTIFF',
+  'TIFF',
+  'PNG',
+  'JPG',
+  'WEBP',
+];
 
 export async function fetchBackendHealth(baseUrl) {
   return apiRequest('/health', { method: 'GET', baseUrl, timeoutMs: 8000 });
@@ -60,4 +58,45 @@ export async function fetchModelsStatus(baseUrl) {
 
 export async function fetchCapabilities(baseUrl) {
   return apiRequest('/api/v1/capabilities', { method: 'GET', baseUrl, timeoutMs: 8000 });
+}
+
+export function resolveModelStatus(modelId, liveModels, hasError = false) {
+  if (!liveModels) {
+    return {
+      status: 'unavailable',
+      label: hasError ? 'Backend Offline' : 'Checking',
+    };
+  }
+
+  if (modelId === 'qwen_vl') {
+    const entry = liveModels.qwen_vl;
+    return {
+      status: entry?.loaded ? 'ready' : 'unavailable',
+      label: entry?.loaded ? 'Connected (Remote GPU)' : 'Unavailable',
+    };
+  }
+
+  if (modelId === 'grounding_dino') {
+    const entry = liveModels.grounding_dino;
+    if (entry?.initialization_error) {
+      return { status: 'failed', label: 'Failed' };
+    }
+    return {
+      status: entry?.loaded ? 'ready' : 'available_on_demand',
+      label: entry?.loaded ? 'Ready' : 'Available On-Demand',
+    };
+  }
+
+  if (modelId === 'change_detection') {
+    const entry = liveModels.change_detection;
+    if (entry?.loaded) {
+      return { status: 'ready', label: 'Ready' };
+    }
+    return {
+      status: 'unavailable',
+      label: 'Weights Missing',
+    };
+  }
+
+  return { status: 'available', label: 'GeoTIFF Ready' };
 }

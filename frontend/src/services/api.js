@@ -1,20 +1,21 @@
 export const DEFAULT_API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000';
 
-export const DEFAULT_DEMO_MODE =
-  String(import.meta.env.VITE_DEMO_MODE ?? 'true').toLowerCase() !== 'false';
-
 export class ApiError extends Error {
-  constructor(message, { status = 0, detail = null, isNetworkError = false } = {}) {
+  constructor(message, { status = 0, detail = null, payload = null, isNetworkError = false } = {}) {
     super(message);
     this.name = 'ApiError';
     this.status = status;
     this.detail = detail;
+    this.payload = payload;
     this.isNetworkError = isNetworkError;
   }
 }
 
-export async function apiRequest(path, { method = 'GET', body = null, baseUrl = DEFAULT_API_BASE_URL, timeoutMs = 30000 } = {}) {
+export async function apiRequest(
+  path,
+  { method = 'GET', body = null, baseUrl = DEFAULT_API_BASE_URL, timeoutMs = 30000 } = {}
+) {
   const cleanBase = baseUrl.replace(/\/+$/, '');
   const url = `${cleanBase}${path}`;
 
@@ -43,6 +44,7 @@ export async function apiRequest(path, { method = 'GET', body = null, baseUrl = 
         {
           status: response.status,
           detail: isJson ? payload?.detail : payload,
+          payload: isJson ? payload : null,
         }
       );
     }
@@ -60,7 +62,7 @@ export async function apiRequest(path, { method = 'GET', body = null, baseUrl = 
       );
     }
     throw new ApiError(
-      `Unable to reach FastAPI backend at ${cleanBase}. Verify the server is running or enable Demo Mode in Settings.`,
+      `Unable to reach FastAPI backend at ${cleanBase}. Verify the server is running.`,
       { isNetworkError: true }
     );
   }
